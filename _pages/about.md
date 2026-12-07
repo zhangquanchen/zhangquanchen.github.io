@@ -854,18 +854,12 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'>VUM: Visual Unified Model for Image Generation and Perception</div>
-    <div class='paper-authors'>
-      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+Z">Zidong Wang</a>,
-      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Y">Yiyuan Zhang</a>,
-      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yue,+X">Xiaoyu Yue</a>,
-      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xue,+X">Xiangyuan Xue</a>,
-      <strong><a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chen,+Z">Zhangquan Chen</a></strong>,
-      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+M">Manyuan Zhang</a>,
-      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ouyang,+W">Wanli Ouyang</a>
-    </div>
+    <div class='paper-authors'>Zidong Wang, Yiyuan Zhang, Xiaoyu Yue, Xiangyuan Xue, <strong>Zhangquan Chen</strong>, Manyuan Zhang, Wanli Ouyang</div>
     <div class='paper-venue'>Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</div>
     <div class='paper-links'>
       <a href="https://arxiv.org/pdf/2611.40327"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/WZDTHU/VUM"><i class="fab fa-github"></i> Code</a>
     </div>
   </div>
 </div>
