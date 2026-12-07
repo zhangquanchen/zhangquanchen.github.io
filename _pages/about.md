@@ -33,9 +33,9 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 
 # 🔥 News
 - *2026.10*: &nbsp;🎉 Release technical report <a href="/#report-youtu-parsing-omni"><em>Youtu-Parsing-Omni</em></a>.
-- *2026.09*: &nbsp;🎉 4 papers (<a href="/#paper-meow-omni">Meow-Omni 1</a>, <a href="/#paper-a-grae">A-GRAE</a>, <a href="/#paper-evidence-rl">Evidence-RL</a>, <a href="https://openreview.net/forum?id=U8cmaFkAVL">VUM</a>) have been accepted by **NeurIPS 2026**.
+- *2026.09*: &nbsp;🎉 4 papers (<a href="/#paper-meow-omni">Meow-Omni 1</a>, <a href="/#paper-a-grae">A-GRAE</a>, <a href="/#paper-evidence-rl">Evidence-RL</a>, <a href="/#paper-vum">VUM</a>) have been accepted by **NeurIPS 2026**.
 - *2026.08*: &nbsp;🎉 1 paper (<a href="/#paper-stable-mm-r1">Stable-MM-R1</a>) has been accepted by **EMNLP 2026**.
-- *2026.08*: &nbsp;🎉 1 paper (<a href="/#paper-nfr">NFR</a>) has been accepted by **Computer Graphics Forum**, and 1 (<a href="/#paper-omnizoo">OmniZoo</a>) by Chinagraph 2026.
+- *2026.08*: &nbsp;🎉 1 paper (<a href="/#paper-nfr">NFR</a>) has been accepted by **Computer Graphics Forum**.
 - *2026.06*: &nbsp;🎉 1 paper (<a href="#paper-spamem">SpaMEM</a>) has been accepted by **ECCV 2026**.
 - *2026.05*: &nbsp;🎉 Release technical report <a href="/#report-llava-ov2"><em>LLaVA-OneVision-2.0</em></a>.
 - *2026.05*: &nbsp;🎉 4 papers (<a href="/#paper-omnivideo-r1">OmniVideo-R1</a>, <a href="/#paper-gtasr">GTASR</a>, <a href="/#paper-reasoning-vla">Reasoning-VLA</a>, <a href="/#paper-l2-vmas">L²-VMAS</a>) have been accepted by **ICML 2026**.
@@ -787,7 +787,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'>EviViT: Evidence-Adaptive Vision Transformers for Fine-Grained Perception</div>
-    <div class='paper-authors'>Yaoxin Niu†, <strong>Zhangquan Chen</strong>†, Yang Zhang, Xiang An, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
+    <div class='paper-authors'>Yaoxin Niu†, <strong>Zhangquan Chen</strong>†, Yang Zhang, Xinlei Yu, Xiang An, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
     <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
     <div class='paper-links'>
       <a href="https://arxiv.org/pdf/2609.37123"><i class="fas fa-file-pdf"></i> Paper</a>
@@ -840,6 +840,32 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
       <a href="https://arxiv.org/pdf/2602.24240"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
       <a href="https://github.com/Blazedengcy/GTASR"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-vum'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">NeurIPS</div>
+      <img src='images/vum.png' alt="VUM" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>VUM: Visual Unified Model for Image Generation and Perception</div>
+    <div class='paper-authors'>
+      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+Z">Zidong Wang</a>,
+      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Y">Yiyuan Zhang</a>,
+      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yue,+X">Xiaoyu Yue</a>,
+      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xue,+X">Xiangyuan Xue</a>,
+      <strong><a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chen,+Z">Zhangquan Chen</a></strong>,
+      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+M">Manyuan Zhang</a>,
+      <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ouyang,+W">Wanli Ouyang</a>
+    </div>
+    <div class='paper-venue'>Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2611.40327"><i class="fas fa-file-pdf"></i> Paper</a>
     </div>
   </div>
 </div>
@@ -960,7 +986,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 
 <div id="panel-talent" class="publication-panel" role="tabpanel" aria-labelledby="tab-talent" tabindex="0" markdown="1">
 
-- **Tencent Qingyun Top Talent Program (腾讯青云人才计划)**
+- Tencent Qingyun Top Talent Program (腾讯青云人才计划)
 - ByteDance Seed Large Model Talent Program (Seed大模型人才计划)
 - ByteDance Jindouyun Top Talent Program (字节筋斗云人才计划)
 - Jingdong Top Young Technical Genius (TGT) Program (京东TGT人才计划)
@@ -989,5 +1015,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 <span class='anchor' id='visitor-stats'></span>
 
 # 📊 Visitor Statistics
+
+Tracking started in February 2026.
 
 {% include visitor-stats.html %}
