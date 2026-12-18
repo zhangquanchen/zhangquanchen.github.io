@@ -42,12 +42,12 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 - *2026.05:* 🎉 4 papers (<a href="/#paper-omnivideo-r1">OmniVideo-R1</a>, <a href="/#paper-gtasr">GTASR</a>, <a href="/#paper-reasoning-vla">Reasoning-VLA</a>, <a href="/#paper-l2-vmas">L²-VMAS</a>) have been accepted by **ICML 2026**.
 - *2026.04:* 🎉 Release technical report <a href="/#report-script-a-video"><em>Script-a-Video</em></a> in Tencent Hunyuan Team.
 <!-- - *2026.04:* 🎉 Release comprehensive survey <a href="/#latent-space"><em>The Latent Space</em></a>. -->
-- *2026.02:* 🎉 3 papers (<a href="/#paper-3dthinker">3DThinker</a>, <a href="/#paper-mact">MACT</a> (<span style="color:red">Highlight</span>), <a href="/#paper-vismem">VisMem</a>) have been accepted by **CVPR 2026**.
+- *2026.02:* 🎉 3 papers (<a href="/#paper-3dthinker">3DThinker</a>, <a href="/#paper-mact">MACT</a> (<span class="distinction">Highlight</span>), <a href="/#paper-vismem">VisMem</a>) have been accepted by **CVPR 2026**.
 - *2026.01:* 🎉 1 paper (<a href="/#paper-vif">ViF</a>) has been accepted by **ICLR 2026**.
-- *2025.11:* 🎉 2 papers (<a href="/#paper-sifthinker">SIFThinker</a>, <a href="/#paper-childbench">ChildBench</a> (<span style="color:red">Oral</span>)) have been accepted by **AAAI 2026**.
+- *2025.11:* 🎉 2 papers (<a href="/#paper-sifthinker">SIFThinker</a>, <a href="/#paper-childbench">ChildBench</a> (<span class="distinction">Oral</span>)) have been accepted by **AAAI 2026**.
 - *2025.09:* 🎉 Release technical report <a href="/#report-llava-ov15"><em>LLaVA-OneVision-1.5</em></a>.
 - *2025.06:* 🎉 1 paper (<a href="/#paper-visrl">VisRL</a>) has been accepted by **ICCV 2025**.
-- *2025.04:* 🎉 1 paper has been accepted by CVPRW 2025 (<span style="color:red">Highlight</span>).
+- *2025.04:* 🎉 1 paper has been accepted by CVPRW 2025 (<span class="distinction">Highlight</span>).
 - *2025.03:* 🎉 1 paper (<a href="/#paper-dv-matcher">DV-Matcher</a>) has been accepted by **CVPR 2025**.
 - &#46;&#46;&#46;&#46;
 {: #news-items}
@@ -56,15 +56,15 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div class="education-item">
   <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
-  <div class="education-text"><strong>Sep. 2026 – 2027:</strong> <strong>Ph.D.</strong>, Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong style="color:#A31515">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
+  <div class="education-text"><strong>Sep. 2026 – 2027:</strong> <strong>Ph.D.</strong>, Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
 </div>
 <div class="education-item">
   <div class="education-logo"><img src="images/mit.png" alt="MIT"></div>
-  <div class="education-text"><strong>Dec. 2024 – Jul. 2025:</strong> Research Intern, <a href="https://www.mit.edu/"><strong style="color:#A31515">Massachusetts Institute of Technology (MIT)</strong></a>, Remote.</div>
+  <div class="education-text"><strong>Dec. 2024 – Jul. 2025:</strong> Research Intern, <a href="https://www.mit.edu/"><strong class="distinction">Massachusetts Institute of Technology (MIT)</strong></a>, Remote.</div>
 </div>
 <div class="education-item">
   <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
-  <div class="education-text"><strong>Sep. 2023 – Jun. 2026:</strong> M.Sc. (change to Ph.D.), Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong style="color:#A31515">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
+  <div class="education-text"><strong>Sep. 2023 – Jun. 2026:</strong> M.Sc. (change to Ph.D.), Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
 </div>
 <div class="education-item">
   <div class="education-logo"><img src="images/sysu.png" alt="Sun Yat-sen University"></div>
@@ -200,7 +200,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   <button type="button" role="tab" id="tab-reasoning" aria-controls="publications-reasoning" aria-selected="true" tabindex="0"><i class="fas fa-brain" aria-hidden="true"></i>Multimodal Reasoning</button>
   <button type="button" role="tab" id="tab-agents" aria-controls="publications-agents" aria-selected="false" tabindex="-1"><i class="fas fa-robot" aria-hidden="true"></i>AI Agents</button>
   <button type="button" role="tab" id="tab-representation" aria-controls="publications-representation" aria-selected="false" tabindex="-1"><i class="fas fa-layer-group" aria-hidden="true"></i>Visual Representation</button>
-  <button type="button" role="tab" id="tab-preprints" aria-controls="publications-preprints" aria-selected="false" tabindex="-1"><i class="fas fa-file-alt" aria-hidden="true"></i>Preprints</button>
 </div>
 
 <div id="publications-reasoning" class="publication-panel" role="tabpanel" aria-labelledby="tab-reasoning" tabindex="0">
@@ -343,6 +342,50 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-selfthinker'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/selfthinker.png' alt="SelfThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Ruqi Huang</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2610.40115"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/zhangquanchen/SelfThinker"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/jankin123/SelfThinker"><i class="fas fa-database"></i> Dataset</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/jankin123/SelfThinker-7B"><i class="fas fa-cube"></i> Model</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-spatial-opsd'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/spatial-opsd.png' alt="Spatial-OPSD" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation</div>
+    <div class='paper-authors'>Zhenyu Liu†, <strong>Zhangquan Chen</strong>†, Keyi Chen, Mingze Sun, Xiang An, Haodong Jing, Ruqi Huang</div>
+    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2609.37055"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/vermouth599/Spatial-OPSD"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-spamem'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -439,9 +482,47 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-worldmodel'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/mentalmap.png' alt="Do LLMs Build World Models From Text?" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Do LLMs Build World Models From Text? A Multilingual Diagnostic of Spatial Reasoning</div>
+    <div class='paper-authors'>Zhikai Pan, Chih-Ting Liao, Chunrui Liu, Xi Xiao, Yitong Qiao, Chunlei Meng, <strong>Zhangquan Chen</strong>, Xin Cao</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2605.28277"><i class="fas fa-file-pdf"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
 </div>
 
 <div id="publications-agents" class="publication-panel" role="tabpanel" aria-labelledby="tab-agents" tabindex="0">
+
+<span class='anchor' id='paper-haprl'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/hrprl.png' alt="HaPRL" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>HaPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Yaoxin Niu, Xiang An, Mingze Sun, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2609.37190"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/zhangquanchen/HAPRL"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
 
 <span class='anchor' id='paper-mact'></span>
 <div class='paper-box'>
@@ -500,6 +581,30 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-cua-master'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/cuamaster.png' alt="CUA-Master" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>CUA-Master: Scaling Computer-use Agents through Open-World Recursive Improvements</div>
+    <div class='paper-authors'>Xinlei Yu, Gen Li, Ji Zhao, <strong>Zhangquan Chen</strong>, Congcong Wang, Shuai Dong, Zelin Peng, Yuqi Xu, Hongrui Wu, Kaiwen Tuo, Cheng Yang, Kaituo Feng, Yifan Wu, Jiayi Zhang, Dongming Wu, Wenqi Shao, Jiaqi Wang, Xiangyu Yue</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://xlyu0106.github.io/CUA-Master/"><i class="fas fa-home"></i> Project page</a>
+      <span class="link-sep">|</span>
+      <a href="https://arxiv.org/pdf/2611.03126"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/xlyu0106/CUA-Master"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/yxl66666/CUAMaster-27B"><i class="fas fa-cube"></i> Model</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-vif'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -516,6 +621,87 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
       <a href="https://arxiv.org/pdf/2509.21789"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
       <a href="https://github.com/YU-deep/ViF"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/evofsm.png' alt="EvoFSM" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>EvoFSM: Controllable Self-Evolution for Deep Research with Finite State Machines</div>
+    <div class='paper-authors'>Shuo Zhang, Chaofa Yuan, Ryan Guo, Xiaomin Yu, Rui Xu, <strong>Zhangquan Chen</strong>, Zinuo Li, Zhi Yang, Shuhao Guan, Zhenheng Tang, Sen Hu, Liwen Zhang, Ronghao Chen, Huacan Wang</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2601.09465"><i class="fas fa-file-pdf"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-skillgenbench'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/skillbench.png' alt="SkillGenBench" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>SkillGenBench: Benchmarking Skill Generation Pipelines for LLM Agents</div>
+    <div class='paper-authors'>Yifan Zhou, Zhentao Zhang, Ziming Cheng, Shuo Zhang, Qizhen Lan, <strong>Zhangquan Chen</strong>, Zhi Yang, Qianyu Xu, Ronghao Chen, Huacan Wang, Sen Hu</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2605.18693"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/QuantaAlpha/SkillGenBench"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-onesearch-vl'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/onesearch.png' alt="OneSearch-VL" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>OneSearch-VL: Unified Multimodal Deep Research Agent for Image and Video</div>
+    <div class='paper-authors'>Hongyu Li, Manyuan Zhang, Kaituo Feng, Shu Chen, Dian Zheng, Hao Li, Hao Yu, <strong>Zhangquan Chen</strong>, Zoey Guo, Ray Zhang, Shaofei Huang, Tianrui Hui, Linjiang Huang, Si Liu</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2610.12419"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/appletea233/OneSearch-VL"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/OneSearch-VL/OneSearch-VL-8B"><i class="fas fa-cube"></i> Model</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-histprune-gui'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/guinav.png' alt="HistPrune-GUI" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Where and How to Prune: An Empirical Study of Visual Token Pruning for GUI Agent Navigation</div>
+    <div class='paper-authors'>Daiqiang Li, Zihao Pan, Zeyu Zhang, Xuyang Liu, Shijia Xu, Ronghao Chen, Huacan Wang, Honggang Chen, Linfeng Zhang, <strong>Zhangquan Chen</strong>, Haiyun Jiang</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2603.26041"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/Daiqiang-Li/HistPrune-GUI"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/lidaiqiang/HistPrune-GUI/tree/main"><i class="fas fa-cube"></i> Model</a>
     </div>
   </div>
 </div>
@@ -612,6 +798,53 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-evivit'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/evivit.png' alt="EviViT" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>EviViT: Evidence-Adaptive Vision Transformers for Fine-Grained Perception</div>
+    <div class='paper-authors'>Yaoxin Niu†, <strong>Zhangquan Chen</strong>†, Yang Zhang, Xinlei Yu, Xiang An, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
+    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2609.37123"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/YXNiu/EviViT"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/datasets/YXNiu/Human-Search-Traces"><i class="fas fa-database"></i> Dataset</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='latent-space'></span>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/latentsurvey.png' alt="The Latent Space survey" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook</div>
+    <div class='paper-authors'>Xinlei Yu†, <strong>Zhangquan Chen</strong>†, Yongbo He†, Tianyu Fu†, Cheng Yang†, Chengming Xu†, Yue Ma†, Xiaobin Hu†, Zhe Cao, Jie Xu, Guibin Zhang, Jiale Tao, Jiayi Zhang, Siyuan Ma, Kaituo Feng, Haojie Huang, Youxing Li, Ronghao Chen, Huacan Wang, Chenglin Wu, Zikun Su, Xiaogang Xu, Kelu Yao, Kun Wang, Chen Gao, Yue Liao, Ruqi Huang, Tao Jin, Zhucun Xue, Cheng Tan, Jiangning Zhang, Wenqi Ren, Yanwei Fu, Yong Liu, Yu Wang, Xiangyu Yue, Yu-Gang Jiang, Shuicheng Yan</div>
+    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2604.02029"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/YU-deep/Awesome-Latent-Space"><i class="fab fa-github"></i> Repository</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/papers/2604.02029"><i class="fas fa-newspaper"></i> Hugging Face</a>
+      <span class="link-sep">|</span>
+      <a href="https://mp.weixin.qq.com/s/6Fini_pAUyB7B5R6GIdfAQ"><i class="fab fa-weixin"></i> Media</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-gtasr'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -670,244 +903,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
-</div>
-
-<div id="publications-preprints" class="publication-panel" role="tabpanel" aria-labelledby="tab-preprints" tabindex="0">
-
-<span class='anchor' id='paper-selfthinker'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/selfthinker.png' alt="SelfThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Ruqi Huang</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2610.40115"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/zhangquanchen/SelfThinker"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/jankin123/SelfThinker"><i class="fas fa-database"></i> Dataset</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/jankin123/SelfThinker-7B"><i class="fas fa-cube"></i> Model</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-spatial-opsd'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/spatial-opsd.png' alt="Spatial-OPSD" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation</div>
-    <div class='paper-authors'>Zhenyu Liu†, <strong>Zhangquan Chen</strong>†, Keyi Chen, Mingze Sun, Xiang An, Haodong Jing, Ruqi Huang</div>
-    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2609.37055"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/vermouth599/Spatial-OPSD"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-worldmodel'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/mentalmap.png' alt="Do LLMs Build World Models From Text?" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Do LLMs Build World Models From Text? A Multilingual Diagnostic of Spatial Reasoning</div>
-    <div class='paper-authors'>Zhikai Pan, Chih-Ting Liao, Chunrui Liu, Xi Xiao, Yitong Qiao, Chunlei Meng, <strong>Zhangquan Chen</strong>, Xin Cao</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2605.28277"><i class="fas fa-file-pdf"></i> Paper</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-haprl'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/hrprl.png' alt="HaPRL" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>HaPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Yaoxin Niu, Xiang An, Mingze Sun, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2609.37190"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/zhangquanchen/HAPRL"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-cua-master'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/cuamaster.png' alt="CUA-Master" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>CUA-Master: Scaling Computer-use Agents through Open-World Recursive Improvements</div>
-    <div class='paper-authors'>Xinlei Yu, Gen Li, Ji Zhao, <strong>Zhangquan Chen</strong>, Congcong Wang, Shuai Dong, Zelin Peng, Yuqi Xu, Hongrui Wu, Kaiwen Tuo, Cheng Yang, Kaituo Feng, Yifan Wu, Jiayi Zhang, Dongming Wu, Wenqi Shao, Jiaqi Wang, Xiangyu Yue</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://xlyu0106.github.io/CUA-Master/"><i class="fas fa-home"></i> Project page</a>
-      <span class="link-sep">|</span>
-      <a href="https://arxiv.org/pdf/2611.03126"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/xlyu0106/CUA-Master"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/yxl66666/CUAMaster-27B"><i class="fas fa-cube"></i> Model</a>
-    </div>
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/evofsm.png' alt="EvoFSM" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>EvoFSM: Controllable Self-Evolution for Deep Research with Finite State Machines</div>
-    <div class='paper-authors'>Shuo Zhang, Chaofa Yuan, Ryan Guo, Xiaomin Yu, Rui Xu, <strong>Zhangquan Chen</strong>, Zinuo Li, Zhi Yang, Shuhao Guan, Zhenheng Tang, Sen Hu, Liwen Zhang, Ronghao Chen, Huacan Wang</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2601.09465"><i class="fas fa-file-pdf"></i> Paper</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-skillgenbench'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/skillbench.png' alt="SkillGenBench" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>SkillGenBench: Benchmarking Skill Generation Pipelines for LLM Agents</div>
-    <div class='paper-authors'>Yifan Zhou, Zhentao Zhang, Ziming Cheng, Shuo Zhang, Qizhen Lan, <strong>Zhangquan Chen</strong>, Zhi Yang, Qianyu Xu, Ronghao Chen, Huacan Wang, Sen Hu</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2605.18693"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/QuantaAlpha/SkillGenBench"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-onesearch-vl'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/onesearch.png' alt="OneSearch-VL" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>OneSearch-VL: Unified Multimodal Deep Research Agent for Image and Video</div>
-    <div class='paper-authors'>Hongyu Li, Manyuan Zhang, Kaituo Feng, Shu Chen, Dian Zheng, Hao Li, Hao Yu, <strong>Zhangquan Chen</strong>, Zoey Guo, Ray Zhang, Shaofei Huang, Tianrui Hui, Linjiang Huang, Si Liu</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2610.12419"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/appletea233/OneSearch-VL"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/OneSearch-VL/OneSearch-VL-8B"><i class="fas fa-cube"></i> Model</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-histprune-gui'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/guinav.png' alt="HistPrune-GUI" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Where and How to Prune: An Empirical Study of Visual Token Pruning for GUI Agent Navigation</div>
-    <div class='paper-authors'>Daiqiang Li, Zihao Pan, Zeyu Zhang, Xuyang Liu, Shijia Xu, Ronghao Chen, Huacan Wang, Honggang Chen, Linfeng Zhang, <strong>Zhangquan Chen</strong>, Haiyun Jiang</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2603.26041"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/Daiqiang-Li/HistPrune-GUI"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/lidaiqiang/HistPrune-GUI/tree/main"><i class="fas fa-cube"></i> Model</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-evivit'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/evivit.png' alt="EviViT" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>EviViT: Evidence-Adaptive Vision Transformers for Fine-Grained Perception</div>
-    <div class='paper-authors'>Yaoxin Niu†, <strong>Zhangquan Chen</strong>†, Yang Zhang, Xinlei Yu, Xiang An, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
-    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2609.37123"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/YXNiu/EviViT"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/datasets/YXNiu/Human-Search-Traces"><i class="fas fa-database"></i> Dataset</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='latent-space'></span>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/latentsurvey.png' alt="The Latent Space survey" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook</div>
-    <div class='paper-authors'>Xinlei Yu†, <strong>Zhangquan Chen</strong>†, Yongbo He†, Tianyu Fu†, Cheng Yang†, Chengming Xu†, Yue Ma†, Xiaobin Hu†, Zhe Cao, Jie Xu, Guibin Zhang, Jiale Tao, Jiayi Zhang, Siyuan Ma, Kaituo Feng, Haojie Huang, Youxing Li, Ronghao Chen, Huacan Wang, Chenglin Wu, Zikun Su, Xiaogang Xu, Kelu Yao, Kun Wang, Chen Gao, Yue Liao, Ruqi Huang, Tao Jin, Zhucun Xue, Cheng Tan, Jiangning Zhang, Wenqi Ren, Yanwei Fu, Yong Liu, Yu Wang, Xiangyu Yue, Yu-Gang Jiang, Shuicheng Yan</div>
-    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2604.02029"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/YU-deep/Awesome-Latent-Space"><i class="fab fa-github"></i> Repository</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/papers/2604.02029"><i class="fas fa-newspaper"></i> Hugging Face</a>
-      <span class="link-sep">|</span>
-      <a href="https://mp.weixin.qq.com/s/6Fini_pAUyB7B5R6GIdfAQ"><i class="fab fa-weixin"></i> Media</a>
-    </div>
-  </div>
-</div>
-
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
@@ -927,16 +922,16 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 </div>
 
-<h1 id="internships">Internships</h1>
+<span class="anchor" id="internships"></span>
+<h2 id="experience">Experience</h2>
 
-<div class="internship-logos">
-  <!-- 每个 logo 独立调高度：改 inline style 里的两个 px 数字即可（建议 40–72px） -->
-  <img src="images/msra.png"      alt="Microsoft Research Asia" style="height: 35px !important; max-height: 40px !important;">
-  <img src="images/bytedance.png" alt="ByteDance"               style="height: 32px !important; max-height: 40px !important;">
-  <img src="images/hunyuan.png"   alt="Tencent Hunyuan"         style="height: 40px !important; max-height: 40px !important;">
-  <img src="images/longcat.png"   alt="Meituan LongCat"         style="height: 38px !important; max-height: 40px !important;">
-  <img src="images/qq.png"        alt="QQ"                      style="height: 38px !important; max-height: 40px !important;">
-  <img src="images/youtu.webp"    alt="Tencent YouTu Lab"       style="height: 70px !important; max-height: 70px !important;">
+<div class="experience-logos">
+  <img src="images/msra.png" alt="Microsoft Research Asia" height="35">
+  <img src="images/bytedance.png" alt="ByteDance" height="32">
+  <img src="images/hunyuan.png" alt="Tencent Hunyuan" height="40">
+  <img src="images/longcat.png" alt="Meituan LongCat" height="38">
+  <img src="images/qq.png" alt="QQ" height="38">
+  <img src="images/youtu.webp" alt="Tencent YouTu Lab" height="70">
 </div>
 
 - **May 2026 – Present:** [Tencent](https://www.tencent.com/en-us/) · Research Intern (青云人才计划) · [YouTu Lab](https://youtu.qq.com/) Shennong Research Center
@@ -946,6 +941,7 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 - **Dec 2024 – Mar 2025:** [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia-zh-cn/) · Research Intern (Rising Star Award) · AI/ML Group
 - **May 2024 – Aug 2024:** [Tencent](https://www.tencent.com/en-us/) · Research Intern · QQ Multimodal LLM Group
 - **2022 – 2024:** [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368) · Chief Technology Officer (CTO) and Co-founder
+{: .experience-list}
 
 <h1 id="honors-and-awards">Honors and Awards</h1>
 
@@ -957,7 +953,7 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div id="panel-scholarships" class="publication-panel" role="tabpanel" aria-labelledby="tab-scholarships" tabindex="0" markdown="1">
 
-- <strong style="color:#A31515">Ph.D. National Scholarship (2026)</strong>
+- <strong class="distinction">Ph.D. National Scholarship (2026)</strong>
 - **Undergraduate National Scholarship (2022)**
 - Tsinghua University Scholarship (2025)
 - Shanghai Institute of Organic Chemistry, CAS Scholarship (2020)
@@ -968,7 +964,7 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div id="panel-competitions" class="publication-panel" role="tabpanel" aria-labelledby="tab-competitions" tabindex="0" markdown="1">
 
-- **Outstanding Winner (<span style="color:#A31515">1st globally</span>, Top 0.03%), 7th SW International College Mathematical Modeling Competition (2022)**
+- **Outstanding Winner (<span class="distinction">1st globally</span>, Top 0.03%), 7th SW International College Mathematical Modeling Competition (2022)**
 - **First Prize, National College Mathematical Modeling Competition (2020)**
 - Second Prize, 12th National College Mathematics Competition (2020)
 - Second Prize, Asia-Pacific Mathematical Modeling Competition (2021)
@@ -990,9 +986,10 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 </div>
 
 <span class='anchor' id='professional-academic-activities'></span>
-<h1 id="experience-and-service">Experience and Service</h1>
+<span class="anchor" id="experience-and-service"></span>
+<h1 id="programs-and-service">Programs and Service</h1>
 
-<div class="publication-tabs" role="tablist" aria-label="Experience and Service categories">
+<div class="publication-tabs" role="tablist" aria-label="Programs and Service categories">
   <button type="button" role="tab" id="tab-talent" aria-controls="panel-talent" aria-selected="true" tabindex="0">Talent Programs</button>
   <button type="button" role="tab" id="tab-degrees" aria-controls="panel-degrees" aria-selected="false" tabindex="-1">Other Degrees</button>
   <button type="button" role="tab" id="tab-services" aria-controls="panel-services" aria-selected="false" tabindex="-1">Services</button>
