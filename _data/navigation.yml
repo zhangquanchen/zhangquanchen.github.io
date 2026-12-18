@@ -1,10 +1,7 @@
-# main navigation links - About Me is in masthead; order: News, Education, Technical Report, Publications, Experience, Honors and Awards, Programs and Service
+# main navigation links - About Me is in masthead; order: News, Technical Report, Publications, Experience, Education, Honors and Awards, Programs and Service
 main:
   - title: "News"
     url: "/#news"
-
-  - title: "Education"
-    url: "/#education"
 
   - title: "Technical Report"
     url: "/#technical-report"
@@ -14,6 +11,9 @@ main:
 
   - title: "Experience"
     url: "/#experience"
+
+  - title: "Education"
+    url: "/#education"
 
   - title: "Honors and Awards"
     url: "/#honors-and-awards"

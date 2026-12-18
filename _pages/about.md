@@ -17,9 +17,7 @@ redirect_from:
 
 <h1 id="about-me">About Me</h1>
 
-I am a PhD student at [Tsinghua University](https://www.tsinghua.edu.cn/), working to advance AGI by improving how multimodal large language models understand the world. My research focuses on [Multimodal Reasoning (RL)](#publications-reasoning), [AI Agents](#publications-agents), and [Visual Representation](#publications-representation).
-
-Previously, I conducted research at the [Massachusetts Institute of Technology (MIT)](https://www.mit.edu/) and earned my B.S. in Electronic Engineering from [Sun Yat-sen University](https://www.sysu.edu.cn/).
+I am a PhD student at [Tsinghua University](https://www.tsinghua.edu.cn/), working to advance AGI by improving how multimodal large language models understand the world. My research focuses on [Multimodal Reasoning (RL)](#publications-reasoning), [AI Agents](#publications-agents), and [Visual Representation](#publications-representation). Previously, I conducted research at the [Massachusetts Institute of Technology (MIT)](https://www.mit.edu/) and earned my B.S. in Electronic Engineering from [Sun Yat-sen University](https://www.sysu.edu.cn/).
 
 I have been researching large language models since 2022. I previously served as CTO and Co-founder of [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368), a Series A-funded startup, where I led the development of Hibug (an early SOTA coding LLM) and Shizhe (an education-focused MLLM). Related products were later acquired by Xueda Education (a publicly listed company).
 
@@ -52,52 +50,9 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 - &#46;&#46;&#46;&#46;
 {: #news-items}
 
-<h1 id="education">Education</h1>
-
-<div class="education-item">
-  <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
-  <div class="education-text"><strong>Sep 2026–2027:</strong> <strong>Ph.D.</strong>, Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
-</div>
-<div class="education-item">
-  <div class="education-logo"><img src="images/mit.png" alt="MIT"></div>
-  <div class="education-text"><strong>Dec 2024–Jul 2025:</strong> Research Intern, <a href="https://www.mit.edu/"><strong class="distinction">Massachusetts Institute of Technology (MIT)</strong></a>, Remote.</div>
-</div>
-<div class="education-item">
-  <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
-  <div class="education-text"><strong>Sep 2023–Jun 2026:</strong> M.Sc. → Ph.D., Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
-</div>
-<div class="education-item">
-  <div class="education-logo"><img src="images/sysu.png" alt="Sun Yat-sen University"></div>
-  <div class="education-text"><strong>Sep 2019–Jun 2023:</strong> B.Sc., Electronic Information Science and Technology, <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, Guangzhou, China · <strong>Rank 2/123</strong></div>
-</div>
-
 <h1 id="technical-report">Technical Report</h1>
 
 <h2 class="report-category" id="foundation-models">Foundation Models</h2>
-
-<span class='anchor' id='report-zgcm-1-5'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <a href="images/zgcm-1.5-overview.png" aria-label="Enlarge the ZGCM-1.5 overview">
-        <img src="images/zgcm-1.5-overview.png" width="1266" height="694" alt="ZGCM-1.5 benchmark results and training overview">
-      </a>
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</div>
-    <div class='paper-authors'>ZGCM Team · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
-    <div class='paper-venue'>Technical report, 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2612.09708"><i class="fas fa-file-pdf"></i> Paper</a>
-      <a href="https://zgcagi.github.io/ZGCM-1.5"><i class="fas fa-home"></i> Project Page</a>
-      <a href="https://huggingface.co/papers/2612.09708"><i class="fas fa-newspaper"></i> HF Daily Paper</a>
-      <a href="https://github.com/zgcagi/ZGCM-1.5"><i class="fab fa-github"></i> GitHub</a>
-      <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><i class="fas fa-cube"></i> Model</a>
-      <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><i class="fas fa-database"></i> Data</a>
-    </div>
-  </div>
-</div>
 
 <span class='anchor' id='report-llava-ov15'></span>
 <div class='paper-box'>
@@ -153,7 +108,51 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='report-zgcm-1-5'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <a href="images/zgcm-1.5-overview.png" aria-label="Enlarge the ZGCM-1.5 overview">
+        <img src="images/zgcm-1.5-overview.png" width="1266" height="694" alt="ZGCM-1.5 benchmark results and training overview">
+      </a>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</div>
+    <div class='paper-authors'>ZGCM Team · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
+    <div class='paper-venue'>Technical report, 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2612.09708"><i class="fas fa-file-pdf"></i> Paper</a>
+      <a href="https://zgcagi.github.io/ZGCM-1.5"><i class="fas fa-home"></i> Project Page</a>
+      <a href="https://huggingface.co/papers/2612.09708"><i class="fas fa-newspaper"></i> HF Daily Paper</a>
+      <a href="https://github.com/zgcagi/ZGCM-1.5"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><i class="fas fa-cube"></i> Model</a>
+      <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><i class="fas fa-database"></i> Data</a>
+    </div>
+  </div>
+</div>
+
 <h2 class="report-category" id="omni-modal-parsing">Omni-Modal Parsing</h2>
+
+<span class='anchor' id='report-script-a-video'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">Report</div>
+      <img src='images/mtss.png' alt="Script-a-Video" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding</div>
+    <div class='paper-authors'><strong>Tencent Hunyuan Team</strong> · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
+    <div class='paper-venue'>Technical report, 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2604.11244"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://mp.weixin.qq.com/s/A6N2-cAo-ddCAGNKo7L7OA"><i class="fab fa-weixin"></i> Media</a>
+    </div>
+  </div>
+</div>
 
 <span class='anchor' id='report-youtu-parsing-omni'></span>
 <div class='paper-box'>
@@ -177,26 +176,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
-<span class='anchor' id='report-script-a-video'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">Report</div>
-      <img src='images/mtss.png' alt="Script-a-Video" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding</div>
-    <div class='paper-authors'><strong>Tencent Hunyuan Team</strong> · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
-    <div class='paper-venue'>Technical report, 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2604.11244"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://mp.weixin.qq.com/s/A6N2-cAo-ddCAGNKo7L7OA"><i class="fab fa-weixin"></i> Media</a>
-    </div>
-  </div>
-</div>
-
 <h1 id="publications">Selected Publications</h1>
 
 <!-- <p style="font-size: 0.9em; color: #666; margin-bottom: 1em;">† Equal contribution</p> -->
@@ -208,24 +187,26 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div id="publications-reasoning" class="publication-panel" role="tabpanel" aria-labelledby="tab-reasoning" tabindex="0">
 
-<span class='anchor' id='paper-visrl'></span>
+<span class='anchor' id='paper-4dthinker'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
-      <div class="badge">ICCV</div>
-      <img src='images/visrl.png' alt="VisRL" style="width: 160px; max-height: 200px; object-fit: contain;">
+      <div class="badge">ICLR</div>
+      <img src='images/4dthinker.png' alt="4DThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
     </div>
   </div>
   <div class='paper-box-text'>
-    <div class='paper-title'>VisRL: Intention-Driven Visual Perception via Reinforced Reasoning</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Xufang Luo, Dongsheng Li</div>
-    <div class='paper-venue'>International Conference on Computer Vision (<strong>ICCV</strong>) & CVPRW <strong>Highlight</strong>, 2025</div>
+    <div class='paper-title'>4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Manyuan Zhang, Xinlei Yu, Xiang An, Bo Li, Xin Xie, ZiDong Wang, Mingze Sun, Shuang Chen, Hongyu Li, Xiaobin Hu, Ruqi Huang</div>
+    <div class='paper-venue'>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</div>
     <div class='paper-links'>
-      <a href="https://tsinghua88.github.io/visrl.github.io/"><i class="fas fa-home"></i> Project page</a>
+      <a href="https://arxiv.org/pdf/2605.05997"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
-      <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_VisRL_Intention-Driven_Visual_Perception_via_Reinforced_Reasoning_ICCV_2025_paper.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+      <a href="https://github.com/zhangquanchen/4DThinker"><i class="fab fa-github"></i> Code</a>
       <span class="link-sep">|</span>
-      <a href="https://github.com/zhangquanchen/VisRL"><i class="fab fa-github"></i> Code</a>
+      <a href="https://huggingface.co/jankin123/4DThinker-3B"><i class="fas fa-cube"></i> Model</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/datasets/jankin123/4DThinker-Training-Data"><i class="fas fa-database"></i> Dataset</a>
     </div>
   </div>
 </div>
@@ -300,6 +281,28 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-visrl'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">ICCV</div>
+      <img src='images/visrl.png' alt="VisRL" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>VisRL: Intention-Driven Visual Perception via Reinforced Reasoning</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Xufang Luo, Dongsheng Li</div>
+    <div class='paper-venue'>International Conference on Computer Vision (<strong>ICCV</strong>) & CVPRW <strong>Highlight</strong>, 2025</div>
+    <div class='paper-links'>
+      <a href="https://tsinghua88.github.io/visrl.github.io/"><i class="fas fa-home"></i> Project page</a>
+      <span class="link-sep">|</span>
+      <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_VisRL_Intention-Driven_Visual_Perception_via_Reinforced_Reasoning_ICCV_2025_paper.pdf"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/zhangquanchen/VisRL"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-a-grae'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -318,74 +321,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
       <a href="https://arxiv.org/pdf/2602.05548"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
       <a href="https://github.com/HKU-HealthAI/A-GRAE"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-4dthinker'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">ICLR</div>
-      <img src='images/4dthinker.png' alt="4DThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Manyuan Zhang, Xinlei Yu, Xiang An, Bo Li, Xin Xie, ZiDong Wang, Mingze Sun, Shuang Chen, Hongyu Li, Xiaobin Hu, Ruqi Huang</div>
-    <div class='paper-venue'>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2605.05997"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/zhangquanchen/4DThinker"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/jankin123/4DThinker-3B"><i class="fas fa-cube"></i> Model</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/datasets/jankin123/4DThinker-Training-Data"><i class="fas fa-database"></i> Dataset</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-selfthinker'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/selfthinker.png' alt="SelfThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Ruqi Huang</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2610.40115"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/zhangquanchen/SelfThinker"><i class="fab fa-github"></i> Code</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/jankin123/SelfThinker"><i class="fas fa-database"></i> Dataset</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/jankin123/SelfThinker-7B"><i class="fas fa-cube"></i> Model</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-spatial-opsd'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/spatial-opsd.png' alt="Spatial-OPSD" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation</div>
-    <div class='paper-authors'>Zhenyu Liu†, <strong>Zhangquan Chen</strong>†, Keyi Chen, Mingze Sun, Xiang An, Haodong Jing, Ruqi Huang</div>
-    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2609.37055"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/vermouth599/Spatial-OPSD"><i class="fab fa-github"></i> Code</a>
     </div>
   </div>
 </div>
@@ -486,6 +421,50 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-selfthinker'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/selfthinker.png' alt="SelfThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Ruqi Huang</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2610.40115"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/zhangquanchen/SelfThinker"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/jankin123/SelfThinker"><i class="fas fa-database"></i> Dataset</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/jankin123/SelfThinker-7B"><i class="fas fa-cube"></i> Model</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-spatial-opsd'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/spatial-opsd.png' alt="Spatial-OPSD" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Spatial-OPSD: Self-Improving Spatial Reasoning via Label-Free Self-Distillation</div>
+    <div class='paper-authors'>Zhenyu Liu†, <strong>Zhangquan Chen</strong>†, Keyi Chen, Mingze Sun, Xiang An, Haodong Jing, Ruqi Huang</div>
+    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2609.37055"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/vermouth599/Spatial-OPSD"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-worldmodel'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -507,26 +486,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 </div>
 
 <div id="publications-agents" class="publication-panel" role="tabpanel" aria-labelledby="tab-agents" tabindex="0">
-
-<span class='anchor' id='paper-haprl'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
-      <img src='images/hrprl.png' alt="HaPRL" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>HaPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Yaoxin Niu, Xiang An, Mingze Sun, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
-    <div class='paper-venue'>arXiv 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2609.37190"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/zhangquanchen/HAPRL"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
 
 <span class='anchor' id='paper-mact'></span>
 <div class='paper-box'>
@@ -585,6 +544,46 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-vif'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">ICLR</div>
+      <img src='images/vif.png' alt="ViF" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow</div>
+    <div class='paper-authors'>Xinlei Yu, Chengming Xu, Guibin Zhang, Yongbo He, <strong>Zhangquan Chen</strong>, Zhucun Xue, Jiangning Zhang, Yue Liao, Xiaobin Hu, Yu-Gang Jiang, Shuicheng Yan</div>
+    <div class='paper-venue'>International Conference on Learning Representations (<strong>ICLR</strong>), 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2509.21789"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/YU-deep/ViF"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-haprl'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <img src='images/hrprl.png' alt="HaPRL" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>HaPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Yaoxin Niu, Xiang An, Mingze Sun, Zhumei Wang, Chih-Ting Liao, Hongkun Cao, Ruqi Huang</div>
+    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2609.37190"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/zhangquanchen/HAPRL"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-cua-master'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -605,26 +604,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
       <a href="https://github.com/xlyu0106/CUA-Master"><i class="fab fa-github"></i> Code</a>
       <span class="link-sep">|</span>
       <a href="https://huggingface.co/yxl66666/CUAMaster-27B"><i class="fas fa-cube"></i> Model</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-vif'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">ICLR</div>
-      <img src='images/vif.png' alt="ViF" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow</div>
-    <div class='paper-authors'>Xinlei Yu, Chengming Xu, Guibin Zhang, Yongbo He, <strong>Zhangquan Chen</strong>, Zhucun Xue, Jiangning Zhang, Yue Liao, Xiaobin Hu, Yu-Gang Jiang, Shuicheng Yan</div>
-    <div class='paper-venue'>International Conference on Learning Representations (<strong>ICLR</strong>), 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2509.21789"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/YU-deep/ViF"><i class="fab fa-github"></i> Code</a>
     </div>
   </div>
 </div>
@@ -714,6 +693,26 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div id="publications-representation" class="publication-panel" role="tabpanel" aria-labelledby="tab-representation" tabindex="0">
 
+<span class='anchor' id='paper-nfr'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">CGF</div>
+      <img src='images/nfr.gif' alt="NFR" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>NFR: Neural Feature-Guided Non-Rigid Shape Registration</div>
+    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Puhua Jiang, Mingze Sun, Ruqi Huang</div>
+    <div class='paper-venue'>Computer Graphics Forum (<strong>CGF</strong>), 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2505.22445"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/rqhuang88/NFR"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='paper-dv-matcher'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -732,26 +731,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
       <a href="https://github.com/rqhuang88/DV-Matcher"><i class="fab fa-github"></i> Code</a>
       <span class="link-sep">|</span>
       <a href="https://drive.google.com/drive/folders/1CK9qihI2yyxkuXsxSHqzTRhLdTk8qghn"><i class="fas fa-database"></i> Dataset</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-nfr'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">CGF</div>
-      <img src='images/nfr.gif' alt="NFR" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>NFR: Neural Feature-Guided Non-Rigid Shape Registration</div>
-    <div class='paper-authors'><strong>Zhangquan Chen</strong>, Puhua Jiang, Mingze Sun, Ruqi Huang</div>
-    <div class='paper-venue'>Computer Graphics Forum (<strong>CGF</strong>), 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2505.22445"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/rqhuang88/NFR"><i class="fab fa-github"></i> Code</a>
     </div>
   </div>
 </div>
@@ -798,6 +777,64 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
       <a href="https://huggingface.co/datasets/smgjch/meow-10k"><i class="fas fa-database"></i> Dataset</a>
       <span class="link-sep">|</span>
       <a href="https://huggingface.co/datasets/smgjch/MeowBench"><i class="fas fa-vial"></i> Benchmark</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-gtasr'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">ICML</div>
+      <img src='images/gtasr.png' alt="GTASR" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution</div>
+    <div class='paper-authors'>Chengyan Deng, <strong>Zhangquan Chen</strong>, Li Yu, Kai Zhang, Xue Zhou, Wang Zhang</div>
+    <div class='paper-venue'>International Conference on Machine Learning (<strong>ICML</strong>), 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2602.24240"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/Blazedengcy/GTASR"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-omnizoo'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">Chinagraph</div>
+      <img src='images/topology.png' alt="OmniZoo" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Topology-Agnostic Animal Motion Generation from Text Prompt</div>
+    <div class='paper-authors'>Keyi Chen, Mingze Sun, Zhenyu Liu, <strong>Zhangquan Chen</strong>, Ruqi Huang</div>
+    <div class='paper-venue'><strong>Chinagraph</strong>, 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2512.10352"><i class="fas fa-file-pdf"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='paper-vum'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">NeurIPS</div>
+      <img src='images/vum.png' alt="VUM" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>VUM: Visual Unified Model for Image Generation and Perception</div>
+    <div class='paper-authors'>Zidong Wang, Yiyuan Zhang, Xiaoyu Yue, Xiangyuan Xue, <strong>Zhangquan Chen</strong>, Manyuan Zhang, Wanli Ouyang</div>
+    <div class='paper-venue'>Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2611.40327"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/WZDTHU/VUM"><i class="fab fa-github"></i> Code</a>
     </div>
   </div>
 </div>
@@ -849,64 +886,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
-<span class='anchor' id='paper-gtasr'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">ICML</div>
-      <img src='images/gtasr.png' alt="GTASR" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution</div>
-    <div class='paper-authors'>Chengyan Deng, <strong>Zhangquan Chen</strong>, Li Yu, Kai Zhang, Xue Zhou, Wang Zhang</div>
-    <div class='paper-venue'>International Conference on Machine Learning (<strong>ICML</strong>), 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2602.24240"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/Blazedengcy/GTASR"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-vum'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">NeurIPS</div>
-      <img src='images/vum.png' alt="VUM" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>VUM: Visual Unified Model for Image Generation and Perception</div>
-    <div class='paper-authors'>Zidong Wang, Yiyuan Zhang, Xiaoyu Yue, Xiangyuan Xue, <strong>Zhangquan Chen</strong>, Manyuan Zhang, Wanli Ouyang</div>
-    <div class='paper-venue'>Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2611.40327"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://github.com/WZDTHU/VUM"><i class="fab fa-github"></i> Code</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='paper-omnizoo'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">Chinagraph</div>
-      <img src='images/topology.png' alt="OmniZoo" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Topology-Agnostic Animal Motion Generation from Text Prompt</div>
-    <div class='paper-authors'>Keyi Chen, Mingze Sun, Zhenyu Liu, <strong>Zhangquan Chen</strong>, Ruqi Huang</div>
-    <div class='paper-venue'><strong>Chinagraph</strong>, 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2512.10352"><i class="fas fa-file-pdf"></i> Paper</a>
-    </div>
-  </div>
-</div>
-
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
@@ -938,14 +917,29 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   <img src="images/youtu.webp" alt="Tencent YouTu Lab" height="70">
 </div>
 
-- **May 2026 – Present:** [Tencent](https://www.tencent.com/en-us/) · Research Intern (青云人才计划) · [YouTu Lab](https://youtu.qq.com/) Shennong Research Center
-- **Dec 2025 – Apr 2026:** [Tencent](https://www.tencent.com/en-us/) · Research Intern (青云人才计划) · [Hunyuan](https://hunyuan.tencent.com/) Multimodal LLM Group
-- **Aug 2025 – Dec 2025:** [Meituan](https://www.meituan.com/) · Research Intern (北斗人才计划) · M17 LongCat Foundation Model Group
+- **May 2026 – Present:** [Tencent](https://www.tencent.com/en-us/) · Research Intern (青云人才计划) · YouTu Lab Shennong Research Center
+- **Dec 2025 – Apr 2026:** [Tencent](https://www.tencent.com/en-us/) · Research Intern (青云人才计划) · **Hunyuan** Multimodal LLM Group
+- **Aug 2025 – Dec 2025:** [Meituan](https://www.meituan.com/) · Research Intern (北斗人才计划) · M17 **LongCat** Foundation Model Group
 - **Apr 2025 – Aug 2025:** [ByteDance](https://www.bytedance.com/zh/) · Research Intern (筋斗云人才计划) · Multimodal LLM Content Understanding Group
 - **Dec 2024 – Mar 2025:** [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia-zh-cn/) · Research Intern (Rising Star Award) · AI/ML Group
 - **May 2024 – Aug 2024:** [Tencent](https://www.tencent.com/en-us/) · Research Intern · QQ Multimodal LLM Group
 - **2022 – 2024:** [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368) · Chief Technology Officer (CTO) and Co-founder
 {: .experience-list}
+
+<h1 id="education">Education</h1>
+
+<div class="education-item">
+  <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
+  <div class="education-text"><strong>Sep 2026–2027:</strong> <strong>Ph.D.</strong>, Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
+</div>
+<div class="education-item">
+  <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
+  <div class="education-text"><strong>Sep 2023–Jun 2026:</strong> M.Sc. → Ph.D., Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
+</div>
+<div class="education-item">
+  <div class="education-logo"><img src="images/sysu.png" alt="Sun Yat-sen University"></div>
+  <div class="education-text"><strong>Sep 2019–Jun 2023:</strong> B.Sc., Electronic Information Science and Technology, <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, Guangzhou, China · <strong>Rank 2/123</strong></div>
+</div>
 
 <h1 id="honors-and-awards">Honors and Awards</h1>
 
@@ -995,7 +989,7 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div class="publication-tabs" role="tablist" aria-label="Programs and Service categories">
   <button type="button" role="tab" id="tab-talent" aria-controls="panel-talent" aria-selected="true" tabindex="0">Talent Programs</button>
-  <button type="button" role="tab" id="tab-degrees" aria-controls="panel-degrees" aria-selected="false" tabindex="-1">Other Degrees</button>
+  <button type="button" role="tab" id="tab-degrees" aria-controls="panel-degrees" aria-selected="false" tabindex="-1">Research &amp; Degrees</button>
   <button type="button" role="tab" id="tab-services" aria-controls="panel-services" aria-selected="false" tabindex="-1">Services</button>
 </div>
 
@@ -1018,7 +1012,8 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div id="panel-degrees" class="publication-panel" role="tabpanel" aria-labelledby="tab-degrees" tabindex="0" markdown="1">
 
-- Minor in Chemistry (Rank 1), Sun Yat-sen University
+- **Dec 2024–Jul 2025:** Research Intern, [**Massachusetts Institute of Technology (MIT)**](https://www.mit.edu/), Remote.
+- **Minor in Chemistry** (Rank 1), Sun Yat-sen University
 
 </div>
 
