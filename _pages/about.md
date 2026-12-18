@@ -915,8 +915,8 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'>UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction</div>
-    <div class='paper-authors'>Weisong Liu†, Zheng Chang†, Yin Xie, Feilong Tang, <strong>Zhangquan Chen</strong>, Xiang An, Xiangru Chen, Zheyu Yang, Ziyong Feng, Jiankang Deng, Zhaoxiang Zhang</div>
-    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
+    <div class='paper-authors'>Weisong Liu, Zheng Chang, Yin Xie, Feilong Tang, <strong>Zhangquan Chen</strong>, Xiang An, Xiangru Chen, Zheyu Yang, Ziyong Feng, Jiankang Deng, Zhaoxiang Zhang</div>
+    <div class='paper-venue'>arXiv 2026</div>
     <div class='paper-links'>
       <a href="https://arxiv.org/pdf/2612.24193v2"><i class="fas fa-file-pdf"></i> Paper</a>
     </div>
