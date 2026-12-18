@@ -903,6 +903,26 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<span class='anchor' id='paper-univia'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">arXiv</div>
+      <a href="images/univia.png" aria-label="Enlarge the UniVIA architecture diagram">
+        <img src="images/univia.png" width="826" height="330" alt="UniVIA architecture for offline and streaming video understanding">
+      </a>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction</div>
+    <div class='paper-authors'>Weisong Liu†, Zheng Chang†, Yin Xie, Feilong Tang, <strong>Zhangquan Chen</strong>, Xiang An, Xiangru Chen, Zheyu Yang, Ziyong Feng, Jiankang Deng, Zhaoxiang Zhang</div>
+    <div class='paper-venue'>(† equal contribution) arXiv 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2612.24193v2"><i class="fas fa-file-pdf"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
 </div>
 
 <span class="anchor" id="internships"></span>
