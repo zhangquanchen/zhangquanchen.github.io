@@ -54,26 +54,26 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <h2 class="report-category" id="foundation-models">Foundation Models</h2>
 
-<span class='anchor' id='report-llava-ov15'></span>
+<span class='anchor' id='report-zgcm-1-5'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
-      <div class="badge">Report</div>
-      <img src='images/llava1d5.png' alt="LLaVA-OneVision-1.5" style="width: 160px; max-height: 200px; object-fit: contain;">
+      <a href="images/zgcm-1.5-overview.png" aria-label="Enlarge the ZGCM-1.5 overview">
+        <img src="images/zgcm-1.5-overview.png" width="1266" height="694" alt="ZGCM-1.5 benchmark results and training overview">
+      </a>
     </div>
   </div>
   <div class='paper-box-text'>
-    <div class='paper-title'>LLaVA-OneVision-1.5: Fully Open Framework for Democratized Multimodal Training</div>
-    <div class='paper-authors'>LMMs-Lab · <strong>Zhangquan Chen</strong></div>
-    <div class='paper-venue'>Technical report, 2025</div>
+    <div class='paper-title'>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</div>
+    <div class='paper-authors'>ZGCM Team · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
+    <div class='paper-venue'>Technical report, 2026</div>
     <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2509.23661"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/lmms-lab/LLaVA-OneVision-1.5-8B-Instruct"><i class="fas fa-cube"></i> Model</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Mid-Training-85M"><i class="fas fa-database"></i> Dataset</a>
-      <span class="link-sep">|</span>
-      <a href="https://mp.weixin.qq.com/s/t0oflHZOVU_73zzq2PCLSw"><i class="fab fa-weixin"></i> Media</a>
+      <a href="https://arxiv.org/pdf/2612.09708"><i class="fas fa-file-pdf"></i> Paper</a>
+      <a href="https://zgcagi.github.io/ZGCM-1.5"><i class="fas fa-home"></i> Project Page</a>
+      <a href="https://huggingface.co/papers/2612.09708"><i class="fas fa-newspaper"></i> HF Daily Paper</a>
+      <a href="https://github.com/zgcagi/ZGCM-1.5"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><i class="fas fa-cube"></i> Model</a>
+      <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><i class="fas fa-database"></i> Data</a>
     </div>
   </div>
 </div>
@@ -108,51 +108,31 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
-<span class='anchor' id='report-zgcm-1-5'></span>
+<span class='anchor' id='report-llava-ov15'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
-      <a href="images/zgcm-1.5-overview.png" aria-label="Enlarge the ZGCM-1.5 overview">
-        <img src="images/zgcm-1.5-overview.png" width="1266" height="694" alt="ZGCM-1.5 benchmark results and training overview">
-      </a>
+      <div class="badge">Report</div>
+      <img src='images/llava1d5.png' alt="LLaVA-OneVision-1.5" style="width: 160px; max-height: 200px; object-fit: contain;">
     </div>
   </div>
   <div class='paper-box-text'>
-    <div class='paper-title'>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</div>
-    <div class='paper-authors'>ZGCM Team · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
-    <div class='paper-venue'>Technical report, 2026</div>
+    <div class='paper-title'>LLaVA-OneVision-1.5: Fully Open Framework for Democratized Multimodal Training</div>
+    <div class='paper-authors'>LMMs-Lab · <strong>Zhangquan Chen</strong></div>
+    <div class='paper-venue'>Technical report, 2025</div>
     <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2612.09708"><i class="fas fa-file-pdf"></i> Paper</a>
-      <a href="https://zgcagi.github.io/ZGCM-1.5"><i class="fas fa-home"></i> Project Page</a>
-      <a href="https://huggingface.co/papers/2612.09708"><i class="fas fa-newspaper"></i> HF Daily Paper</a>
-      <a href="https://github.com/zgcagi/ZGCM-1.5"><i class="fab fa-github"></i> GitHub</a>
-      <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><i class="fas fa-cube"></i> Model</a>
-      <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><i class="fas fa-database"></i> Data</a>
+      <a href="https://arxiv.org/pdf/2509.23661"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/lmms-lab/LLaVA-OneVision-1.5-8B-Instruct"><i class="fas fa-cube"></i> Model</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Mid-Training-85M"><i class="fas fa-database"></i> Dataset</a>
+      <span class="link-sep">|</span>
+      <a href="https://mp.weixin.qq.com/s/t0oflHZOVU_73zzq2PCLSw"><i class="fab fa-weixin"></i> Media</a>
     </div>
   </div>
 </div>
 
 <h2 class="report-category" id="omni-modal-parsing">Omni-Modal Parsing</h2>
-
-<span class='anchor' id='report-script-a-video'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">Report</div>
-      <img src='images/mtss.png' alt="Script-a-Video" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding</div>
-    <div class='paper-authors'><strong>Tencent Hunyuan Team</strong> · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
-    <div class='paper-venue'>Technical report, 2026</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2604.11244"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://mp.weixin.qq.com/s/A6N2-cAo-ddCAGNKo7L7OA"><i class="fab fa-weixin"></i> Media</a>
-    </div>
-  </div>
-</div>
 
 <span class='anchor' id='report-youtu-parsing-omni'></span>
 <div class='paper-box'>
@@ -172,6 +152,26 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
       <a href="https://github.com/TencentCloudADP/youtu-parsing/tree/main/youtu_parsing_omni"><i class="fab fa-github"></i> Code</a>
       <span class="link-sep">|</span>
       <a href="https://huggingface.co/tencent/Youtu-Parsing-Omni"><i class="fas fa-cube"></i> Model</a>
+    </div>
+  </div>
+</div>
+
+<span class='anchor' id='report-script-a-video'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">Report</div>
+      <img src='images/mtss.png' alt="Script-a-Video" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding</div>
+    <div class='paper-authors'><strong>Tencent Hunyuan Team</strong> · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
+    <div class='paper-venue'>Technical report, 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2604.11244"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://mp.weixin.qq.com/s/A6N2-cAo-ddCAGNKo7L7OA"><i class="fab fa-weixin"></i> Media</a>
     </div>
   </div>
 </div>
