@@ -1,38 +1,38 @@
-/* Education: logo + text 同一行 */
 .education-item {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: nowrap !important;
-    align-items: center !important;
-    gap: 1em;
-    margin-bottom: 0.8em;
-    padding: 0.5em 0;
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.55rem 0;
 }
 
-.education-item .education-logo {
-    flex-shrink: 0 !important;
-    flex-grow: 0 !important;
-    width: 48px !important;
-    min-width: 48px !important;
-    height: 48px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
+.education-logo {
+    flex: 0 0 40px;
 }
 
-.education-item .education-logo img {
-    width: 48px !important;
-    height: 48px !important;
-    max-width: 48px !important;
-    max-height: 48px !important;
-    object-fit: contain !important;
-    border-radius: 0 !important;
-    margin: 0 !important;
+.education-logo img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 0;
 }
 
-.education-item .education-text {
-    flex: 1 !important;
+.education-text {
     min-width: 0;
-    font-size: 1em;
+    font-size: 0.94rem;
     line-height: 1.5;
+    text-wrap: pretty;
+}
+
+.education-text > strong:first-child {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 925px) and (max-width: 1279px) {
+    .education-text {
+        font-size: clamp(0.9rem, 1.1vw, 0.94rem);
+        letter-spacing: -0.012em;
+    }
 }

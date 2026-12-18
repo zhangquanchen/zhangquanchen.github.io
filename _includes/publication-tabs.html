@@ -28,7 +28,8 @@
     const details = document.createElement('details');
     details.className = 'more-items';
     const summary = document.createElement('summary');
-    summary.innerHTML = `<span class="show-more">More… (${entries.length - limit})</span><span class="show-less">Less</span>`;
+    const label = container.tagName === 'UL' ? 'programs' : 'papers';
+    summary.innerHTML = `<span class="show-more">Show all ${entries.length} ${label}</span><span class="show-less">Show fewer ${label}</span>`;
     details.appendChild(summary);
 
     if (container.tagName === 'UL') {

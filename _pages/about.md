@@ -56,22 +56,24 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <div class="education-item">
   <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
-  <div class="education-text"><strong>Sep. 2026 – 2027:</strong> <strong>Ph.D.</strong>, Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
+  <div class="education-text"><strong>Sep 2026–2027:</strong> <strong>Ph.D.</strong>, Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
 </div>
 <div class="education-item">
   <div class="education-logo"><img src="images/mit.png" alt="MIT"></div>
-  <div class="education-text"><strong>Dec. 2024 – Jul. 2025:</strong> Research Intern, <a href="https://www.mit.edu/"><strong class="distinction">Massachusetts Institute of Technology (MIT)</strong></a>, Remote.</div>
+  <div class="education-text"><strong>Dec 2024–Jul 2025:</strong> Research Intern, <a href="https://www.mit.edu/"><strong class="distinction">Massachusetts Institute of Technology (MIT)</strong></a>, Remote.</div>
 </div>
 <div class="education-item">
   <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
-  <div class="education-text"><strong>Sep. 2023 – Jun. 2026:</strong> M.Sc. (change to Ph.D.), Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
+  <div class="education-text"><strong>Sep 2023–Jun 2026:</strong> M.Sc. → Ph.D., Data Science and Information Technology, <a href="https://www.tsinghua.edu.cn/"><strong class="distinction">Tsinghua University (THU)</strong></a>, Beijing, China.</div>
 </div>
 <div class="education-item">
   <div class="education-logo"><img src="images/sysu.png" alt="Sun Yat-sen University"></div>
-  <div class="education-text"><strong>Sep. 2019 – Jun. 2023:</strong> B.Sc., Electronic Information Science and Technology, <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, Guangzhou, China. (<strong>Rank 2/123</strong>)</div>
+  <div class="education-text"><strong>Sep 2019–Jun 2023:</strong> B.Sc., Electronic Information Science and Technology, <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, Guangzhou, China · <strong>Rank 2/123</strong></div>
 </div>
 
 <h1 id="technical-report">Technical Report</h1>
+
+<h2 class="report-category" id="foundation-models">Foundation Models</h2>
 
 <span class='anchor' id='report-zgcm-1-5'></span>
 <div class='paper-box'>
@@ -97,24 +99,26 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
-<span class='anchor' id='report-youtu-parsing-omni'></span>
+<span class='anchor' id='report-llava-ov15'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
       <div class="badge">Report</div>
-      <img src='images/youtu.jpg' alt="Youtu-Parsing-Omni" style="width: 160px; max-height: 200px; object-fit: contain;">
+      <img src='images/llava1d5.png' alt="LLaVA-OneVision-1.5" style="width: 160px; max-height: 200px; object-fit: contain;">
     </div>
   </div>
   <div class='paper-box-text'>
-    <div class='paper-title'>Youtu-Parsing-Omni: One Encoder, One Schema, Every Modality</div>
-    <div class='paper-authors'>Yunhang Shen†, <strong>Zhangquan Chen</strong>†, Xiaotian Li†, Zhongpeng Cai†, Qing Zhou, Zekai Zhang, Kun Zhang, Zezhong Wu, Jian Hu, Haihan Gao, Heting Gao, Xin Li, Yinsong Liu, Deqian Jiang, Di Yin, Haoyu Cao, Xing Sun, et al.</div>
-    <div class='paper-venue'>(† equal contribution) Technical report, 2026</div>
+    <div class='paper-title'>LLaVA-OneVision-1.5: Fully Open Framework for Democratized Multimodal Training</div>
+    <div class='paper-authors'>LMMs-Lab · <strong>Zhangquan Chen</strong></div>
+    <div class='paper-venue'>Technical report, 2025</div>
     <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2610.39301"><i class="fas fa-file-pdf"></i> Paper</a>
+      <a href="https://arxiv.org/pdf/2509.23661"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
-      <a href="https://github.com/TencentCloudADP/youtu-parsing/tree/main/youtu_parsing_omni"><i class="fab fa-github"></i> Code</a>
+      <a href="https://huggingface.co/lmms-lab/LLaVA-OneVision-1.5-8B-Instruct"><i class="fas fa-cube"></i> Model</a>
       <span class="link-sep">|</span>
-      <a href="https://huggingface.co/tencent/Youtu-Parsing-Omni"><i class="fas fa-cube"></i> Model</a>
+      <a href="https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Mid-Training-85M"><i class="fas fa-database"></i> Dataset</a>
+      <span class="link-sep">|</span>
+      <a href="https://mp.weixin.qq.com/s/t0oflHZOVU_73zzq2PCLSw"><i class="fab fa-weixin"></i> Media</a>
     </div>
   </div>
 </div>
@@ -149,6 +153,30 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
 </div>
 
+<h2 class="report-category" id="omni-modal-parsing">Omni-Modal Parsing</h2>
+
+<span class='anchor' id='report-youtu-parsing-omni'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">Report</div>
+      <img src='images/youtu.jpg' alt="Youtu-Parsing-Omni" style="width: 160px; max-height: 200px; object-fit: contain;">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>Youtu-Parsing-Omni: One Encoder, One Schema, Every Modality</div>
+    <div class='paper-authors'>Tencent Youtu Team · Yunhang Shen†, <strong>Zhangquan Chen</strong>†, Xiaotian Li†, Zhongpeng Cai†, Qing Zhou, Zekai Zhang, Kun Zhang, Zezhong Wu, Jian Hu, Haihan Gao, Heting Gao, Xin Li, Yinsong Liu, Deqian Jiang, Di Yin, Haoyu Cao, Xing Sun, et al.</div>
+    <div class='paper-venue'>(† equal contribution) Technical report, 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2610.39301"><i class="fas fa-file-pdf"></i> Paper</a>
+      <span class="link-sep">|</span>
+      <a href="https://github.com/TencentCloudADP/youtu-parsing/tree/main/youtu_parsing_omni"><i class="fab fa-github"></i> Code</a>
+      <span class="link-sep">|</span>
+      <a href="https://huggingface.co/tencent/Youtu-Parsing-Omni"><i class="fas fa-cube"></i> Model</a>
+    </div>
+  </div>
+</div>
+
 <span class='anchor' id='report-script-a-video'></span>
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -159,36 +187,12 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'>Script-a-Video: Deep Structured Audio-visual Captions via Factorized Streams and Relational Grounding</div>
-    <div class='paper-authors'>Tencent Hunyuan Team · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
+    <div class='paper-authors'><strong>Tencent Hunyuan Team</strong> · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
     <div class='paper-venue'>Technical report, 2026</div>
     <div class='paper-links'>
       <a href="https://arxiv.org/pdf/2604.11244"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
       <a href="https://mp.weixin.qq.com/s/A6N2-cAo-ddCAGNKo7L7OA"><i class="fab fa-weixin"></i> Media</a>
-    </div>
-  </div>
-</div>
-
-<span class='anchor' id='report-llava-ov15'></span>
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div class='paper-image-wrap'>
-      <div class="badge">Report</div>
-      <img src='images/llava1d5.png' alt="LLaVA-OneVision-1.5" style="width: 160px; max-height: 200px; object-fit: contain;">
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <div class='paper-title'>LLaVA-OneVision-1.5: Fully Open Framework for Democratized Multimodal Training</div>
-    <div class='paper-authors'>LMMs-Lab · <strong>Zhangquan Chen</strong></div>
-    <div class='paper-venue'>Technical report, 2025</div>
-    <div class='paper-links'>
-      <a href="https://arxiv.org/pdf/2509.23661"><i class="fas fa-file-pdf"></i> Paper</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/lmms-lab/LLaVA-OneVision-1.5-8B-Instruct"><i class="fas fa-cube"></i> Model</a>
-      <span class="link-sep">|</span>
-      <a href="https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Mid-Training-85M"><i class="fas fa-database"></i> Dataset</a>
-      <span class="link-sep">|</span>
-      <a href="https://mp.weixin.qq.com/s/t0oflHZOVU_73zzq2PCLSw"><i class="fab fa-weixin"></i> Media</a>
     </div>
   </div>
 </div>
@@ -1002,8 +1006,8 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
   <li>ByteDance Jindouyun Top Talent Program (Internship) <span lang="zh">字节筋斗云人才计划（实习）</span></li>
   <li>Alibaba Star Talent Program <span lang="zh">阿里巴巴阿里星人才计划</span></li>
   <li>Huawei Top Minds <span lang="zh">华为Topminds天才少年</span></li>
-  <li>ByteDance Frontier Talent Program (Singapore) <span lang="zh">字节跳动前沿人才计划（新加坡）</span></li>
   <li>JD.com Top Young Technical Genius (TGT) Program <span lang="zh">京东TGT人才计划</span></li>
+  <li>ByteDance Frontier Talent Program (Singapore) <span lang="zh">字节跳动前沿人才计划（新加坡）</span></li>
   <li>Meituan Beidou Top Talent Program (Internship) <span lang="zh">美团北斗人才计划（实习）</span></li>
   <li>Xiaohongshu RedStar <span lang="zh">小红书 RedStar</span></li>
   <li>ModelBest “Ahead Four” Top Talent Program (Internship) <span lang="zh">面壁前进四人才计划（实习）</span></li>
@@ -1031,6 +1035,6 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <h1 id="visitor-stats">Visitor Statistics</h1>
 
-Tracking started in February 2026.
+Tracking started in 2026-02.
 
 {% include visitor-stats.html %}
