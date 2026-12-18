@@ -15,10 +15,15 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
+<h1 id="about-me">About Me</h1>
 
-# 👋 About Me
-I am currently a PhD student at [Tsinghua University](https://www.tsinghua.edu.cn/), devoted to advancing AGI by enhancing the understanding capabilities of multimodal large language models. My research focuses on [Multimodal Reasoning](#publications-reasoning) (RL), [AI Agents](#publications-agents), and [Visual Representation](#publications-representation). Prior to this, I conducted research at [Massachusetts Institute of Technology (MIT)](https://www.mit.edu/) and earned my B.S. in Electronic Engineering from [Sun Yat-sen University](https://www.sysu.edu.cn/).
+I am currently a PhD student at [Tsinghua University](https://www.tsinghua.edu.cn/), devoted to advancing AGI by enhancing the understanding capabilities of multimodal large language models. Prior to this, I conducted research at [Massachusetts Institute of Technology (MIT)](https://www.mit.edu/) and earned my B.S. in Electronic Engineering from [Sun Yat-sen University](https://www.sysu.edu.cn/).
+
+<nav class="research-links" aria-label="Browse publications by research area">
+  <a href="#publications-reasoning"><i class="fas fa-brain" aria-hidden="true"></i>Multimodal Reasoning (RL)<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  <a href="#publications-agents"><i class="fas fa-robot" aria-hidden="true"></i>AI Agents<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  <a href="#publications-representation"><i class="fas fa-layer-group" aria-hidden="true"></i>Visual Representation<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+</nav>
 
 I have been researching large language models since 2022. I previously served as CTO and Co-founder of [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368), a Series A-funded startup, where I led the development of Hibug (an early SOTA coding LLM) and Shizhe (an education-focused MLLM). Related products were later acquired by Xueda Education (a publicly listed company).
 
@@ -26,33 +31,36 @@ Since 2024, I have interned at [Microsoft Research Asia (MSRA)](https://www.micr
 
 I have authored 40+ papers, including 20+ publications in CCF-A conferences/journals and 15+ first-author papers.
 
-I am currently seeking suitable collaboration or job opportunities. Feel free to reach out! ([czq23@mails.tsinghua.edu.cn](mailto:czq23@mails.tsinghua.edu.cn)).
+I am open to collaborations and job opportunities. Feel free to reach out at [czq23@mails.tsinghua.edu.cn](mailto:czq23@mails.tsinghua.edu.cn).
 
+<h1 id="news">News</h1>
 
-<span class='anchor' id='news'></span>
+- *2026.12:* 🎉 Release technical report <a href="/#report-zgcm-1-5"><em>ZGCM-1.5</em></a>.
+- *2026.12:* 🎉 1 paper (<a href="/#paper-4dthinker">4DThinker</a>) has been accepted by **ICLR 2027**.
+- *2026.10:* 🎉 Release technical report <a href="/#report-youtu-parsing-omni"><em>Youtu-Parsing-Omni</em></a>.
+- *2026.09:* 🎉 4 papers (<a href="/#paper-meow-omni">Meow-Omni 1</a>, <a href="/#paper-a-grae">A-GRAE</a>, <a href="/#paper-evidence-rl">Evidence-RL</a>, <a href="/#paper-vum">VUM</a>) have been accepted by **NeurIPS 2026**.
+- *2026.08:* 🎉 1 paper (<a href="/#paper-stable-mm-r1">Stable-MM-R1</a>) has been accepted by **EMNLP 2026**.
+- *2026.08:* 🎉 1 paper (<a href="/#paper-nfr">NFR</a>) has been accepted by **Computer Graphics Forum**.
 
-# 🔥 News
-- *2026.10*: &nbsp;🎉 Release technical report <a href="/#report-youtu-parsing-omni"><em>Youtu-Parsing-Omni</em></a>.
-- *2026.09*: &nbsp;🎉 4 papers (<a href="/#paper-meow-omni">Meow-Omni 1</a>, <a href="/#paper-a-grae">A-GRAE</a>, <a href="/#paper-evidence-rl">Evidence-RL</a>, <a href="/#paper-vum">VUM</a>) have been accepted by **NeurIPS 2026**.
-- *2026.08*: &nbsp;🎉 1 paper (<a href="/#paper-stable-mm-r1">Stable-MM-R1</a>) has been accepted by **EMNLP 2026**.
-- *2026.08*: &nbsp;🎉 1 paper (<a href="/#paper-nfr">NFR</a>) has been accepted by **Computer Graphics Forum**.
-- *2026.06*: &nbsp;🎉 1 paper (<a href="#paper-spamem">SpaMEM</a>) has been accepted by **ECCV 2026**.
-- *2026.05*: &nbsp;🎉 Release technical report <a href="/#report-llava-ov2"><em>LLaVA-OneVision-2.0</em></a>.
-- *2026.05*: &nbsp;🎉 4 papers (<a href="/#paper-omnivideo-r1">OmniVideo-R1</a>, <a href="/#paper-gtasr">GTASR</a>, <a href="/#paper-reasoning-vla">Reasoning-VLA</a>, <a href="/#paper-l2-vmas">L²-VMAS</a>) have been accepted by **ICML 2026**.
-- *2026.04*: &nbsp;🎉 Release technical report <a href="/#report-script-a-video"><em>Script-a-Video</em></a> in Tencent Hunyuan Team.
-<!-- - *2026.04*: &nbsp;🎉 Release comprehensive survey <a href="/#latent-space"><em>The Latent Space</em></a>. -->
-- *2026.02*: &nbsp;🎉 3 papers (<a href="/#paper-3dthinker">3DThinker</a>, <a href="/#paper-mact">MACT</a> (<span style="color:red">Highlight</span>), <a href="/#paper-vismem">VisMem</a>) have been accepted by **CVPR 2026**.
-- *2026.01*: &nbsp;🎉 1 paper (<a href="/#paper-vif">ViF</a>) has been accepted by **ICLR 2026**.
-- *2025.11*: &nbsp;🎉 2 papers (<a href="/#paper-sifthinker">SIFThinker</a>, <a href="/#paper-childbench">ChildBench</a> (<span style="color:red">Oral</span>)) have been accepted by **AAAI 2026**.
-- *2025.09*: &nbsp;🎉 Release technical report <a href="/#report-llava-ov15"><em>LLaVA-OneVision-1.5</em></a>.
-- *2025.06*: &nbsp;🎉 1 paper (<a href="/#paper-visrl">VisRL</a>) has been accepted by **ICCV 2025**.
-- *2025.04*: &nbsp;🎉 1 paper has been accepted by CVPRW 2025 (<span style="color:red">Highlight</span>).
-- *2025.03*: &nbsp;🎉 1 paper (<a href="/#paper-dv-matcher">DV-Matcher</a>) has been accepted by **CVPR 2025**.
-- ...
+<details class="news-archive" markdown="1">
+<summary>Earlier news</summary>
 
-<span class='anchor' id='education'></span>
+- *2026.06:* 🎉 1 paper (<a href="#paper-spamem">SpaMEM</a>) has been accepted by **ECCV 2026**.
+- *2026.05:* 🎉 Release technical report <a href="/#report-llava-ov2"><em>LLaVA-OneVision-2.0</em></a>.
+- *2026.05:* 🎉 4 papers (<a href="/#paper-omnivideo-r1">OmniVideo-R1</a>, <a href="/#paper-gtasr">GTASR</a>, <a href="/#paper-reasoning-vla">Reasoning-VLA</a>, <a href="/#paper-l2-vmas">L²-VMAS</a>) have been accepted by **ICML 2026**.
+- *2026.04:* 🎉 Release technical report <a href="/#report-script-a-video"><em>Script-a-Video</em></a> in Tencent Hunyuan Team.
+<!-- - *2026.04:* 🎉 Release comprehensive survey <a href="/#latent-space"><em>The Latent Space</em></a>. -->
+- *2026.02:* 🎉 3 papers (<a href="/#paper-3dthinker">3DThinker</a>, <a href="/#paper-mact">MACT</a> (<span style="color:red">Highlight</span>), <a href="/#paper-vismem">VisMem</a>) have been accepted by **CVPR 2026**.
+- *2026.01:* 🎉 1 paper (<a href="/#paper-vif">ViF</a>) has been accepted by **ICLR 2026**.
+- *2025.11:* 🎉 2 papers (<a href="/#paper-sifthinker">SIFThinker</a>, <a href="/#paper-childbench">ChildBench</a> (<span style="color:red">Oral</span>)) have been accepted by **AAAI 2026**.
+- *2025.09:* 🎉 Release technical report <a href="/#report-llava-ov15"><em>LLaVA-OneVision-1.5</em></a>.
+- *2025.06:* 🎉 1 paper (<a href="/#paper-visrl">VisRL</a>) has been accepted by **ICCV 2025**.
+- *2025.04:* 🎉 1 paper has been accepted by CVPRW 2025 (<span style="color:red">Highlight</span>).
+- *2025.03:* 🎉 1 paper (<a href="/#paper-dv-matcher">DV-Matcher</a>) has been accepted by **CVPR 2025**.
 
-# 📖 Education
+</details>
+
+<h1 id="education">Education</h1>
 
 <div class="education-item">
   <div class="education-logo"><img src="images/tsinghua.png" alt="Tsinghua University"></div>
@@ -71,9 +79,29 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
   <div class="education-text"><strong>Sep. 2019 – Jun. 2023:</strong> B.Sc., Electronic Information Science and Technology, <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, Guangzhou, China. (<strong>Rank 2/123</strong>)</div>
 </div>
 
-<span class='anchor' id='technical-report'></span>
+<h1 id="technical-report">Technical Report</h1>
 
-# 📑 Technical Report
+<span class='anchor' id='report-zgcm-1-5'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <img src="images/zgcm-1.5.png" width="160" height="84" alt="ZGCM-1.5-27B">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</div>
+    <div class='paper-authors'>ZGCM Team · <strong>Zhangquan Chen</strong> (Core Contributor)</div>
+    <div class='paper-venue'>Technical report, 2026</div>
+    <div class='paper-links'>
+      <a href="https://arxiv.org/pdf/2612.09708"><i class="fas fa-file-pdf"></i> Paper</a>
+      <a href="https://zgcagi.github.io/ZGCM-1.5"><i class="fas fa-home"></i> Project Page</a>
+      <a href="https://huggingface.co/papers/2612.09708"><i class="fas fa-newspaper"></i> HF Daily Paper</a>
+      <a href="https://github.com/zgcagi/ZGCM-1.5"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><i class="fas fa-cube"></i> Model</a>
+      <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><i class="fas fa-database"></i> Data</a>
+    </div>
+  </div>
+</div>
 
 <span class='anchor' id='report-youtu-parsing-omni'></span>
 <div class='paper-box'>
@@ -171,14 +199,13 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
   </div>
 </div>
 
-<span class='anchor' id='publications'></span>
+<h1 id="publications">Selected Publications</h1>
 
-# 📝 Selected Publications 
 <!-- <p style="font-size: 0.9em; color: #666; margin-bottom: 1em;">† Equal contribution</p> -->
-<div class="publication-tabs" role="tablist" aria-label="Publication categories">
-  <button type="button" role="tab" id="tab-reasoning" aria-controls="publications-reasoning" aria-selected="true" tabindex="0">Multimodal Reasoning</button>
-  <button type="button" role="tab" id="tab-agents" aria-controls="publications-agents" aria-selected="false" tabindex="-1">AI Agents</button>
-  <button type="button" role="tab" id="tab-representation" aria-controls="publications-representation" aria-selected="false" tabindex="-1">Visual Representation</button>
+<div class="publication-tabs research-tabs" role="tablist" aria-label="Publication categories">
+  <button type="button" role="tab" id="tab-reasoning" aria-controls="publications-reasoning" aria-selected="true" tabindex="0"><i class="fas fa-brain" aria-hidden="true"></i>Multimodal Reasoning</button>
+  <button type="button" role="tab" id="tab-agents" aria-controls="publications-agents" aria-selected="false" tabindex="-1"><i class="fas fa-robot" aria-hidden="true"></i>AI Agents</button>
+  <button type="button" role="tab" id="tab-representation" aria-controls="publications-representation" aria-selected="false" tabindex="-1"><i class="fas fa-layer-group" aria-hidden="true"></i>Visual Representation</button>
 </div>
 
 <div id="publications-reasoning" class="publication-panel" role="tabpanel" aria-labelledby="tab-reasoning" tabindex="0">
@@ -301,14 +328,14 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div class='paper-image-wrap'>
-      <div class="badge">arXiv</div>
+      <div class="badge">ICLR</div>
       <img src='images/4dthinker.png' alt="4DThinker" style="width: 160px; max-height: 200px; object-fit: contain;">
     </div>
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'>4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding</div>
     <div class='paper-authors'><strong>Zhangquan Chen</strong>, Manyuan Zhang, Xinlei Yu, Xiang An, Bo Li, Xin Xie, ZiDong Wang, Mingze Sun, Shuang Chen, Hongyu Li, Xiaobin Hu, Ruqi Huang</div>
-    <div class='paper-venue'>arXiv 2026</div>
+    <div class='paper-venue'>International Conference on Learning Representations (<strong>ICLR</strong>), 2027</div>
     <div class='paper-links'>
       <a href="https://arxiv.org/pdf/2605.05997"><i class="fas fa-file-pdf"></i> Paper</a>
       <span class="link-sep">|</span>
@@ -901,9 +928,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 
 </div>
 
-<span class='anchor' id='internships'></span>
-
-# 💼 Internships
+<h1 id="internships">Internships</h1>
 
 <div class="internship-logos">
   <!-- 每个 logo 独立调高度：改 inline style 里的两个 px 数字即可（建议 40–72px） -->
@@ -923,9 +948,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 - **May 2024 – Aug 2024:** [Tencent](https://www.tencent.com/en-us/) · Research Intern · QQ Multimodal LLM Group
 - **2022 – 2024:** [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368) · Chief Technology Officer (CTO) and Co-founder
 
-<span class='anchor' id='honors-and-awards'></span>
-
-# 🎖 Honors and Awards
+<h1 id="honors-and-awards">Honors and Awards</h1>
 
 <div class="publication-tabs" role="tablist" aria-label="Honors and Awards categories">
   <button type="button" role="tab" id="tab-scholarships" aria-controls="panel-scholarships" aria-selected="true" tabindex="0">Scholarship Awards</button>
@@ -968,9 +991,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 </div>
 
 <span class='anchor' id='professional-academic-activities'></span>
-<span class='anchor' id='experience-and-service'></span>
-
-# 🌟 Experience and Service
+<h1 id="experience-and-service">Experience and Service</h1>
 
 <div class="publication-tabs" role="tablist" aria-label="Experience and Service categories">
   <button type="button" role="tab" id="tab-talent" aria-controls="panel-talent" aria-selected="true" tabindex="0">Talent Programs</button>
@@ -978,15 +999,21 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
   <button type="button" role="tab" id="tab-services" aria-controls="panel-services" aria-selected="false" tabindex="-1">Services</button>
 </div>
 
-<div id="panel-talent" class="publication-panel" role="tabpanel" aria-labelledby="tab-talent" tabindex="0" markdown="1">
-
-- Tencent Qingyun Top Talent Program (腾讯青云人才计划)
-- ByteDance Seed Large Model Talent Program (Seed大模型人才计划)
-- ByteDance Jindouyun Top Talent Program (字节筋斗云人才计划)
-- Jingdong Top Young Technical Genius (TGT) Program (京东TGT人才计划)
-- Meituan Beidou Top Talent Program（美团北斗人才计划）
-- ModelBest "Ahead Four" Top Talent Program (面壁前进四人才计划)
-
+<div id="panel-talent" class="publication-panel" role="tabpanel" aria-labelledby="tab-talent" tabindex="0">
+<ul class="talent-list">
+  <li>Tencent Qingyun Top Talent Program <span lang="zh">腾讯青云人才计划</span></li>
+  <li>ByteDance Seed Large Model Talent Program (Internship) <span lang="zh">Seed大模型人才计划（实习）</span></li>
+  <li>ByteDance Jindouyun Top Talent Program (Internship) <span lang="zh">字节筋斗云人才计划（实习）</span></li>
+  <li>Alibaba Star Talent Program <span lang="zh">阿里巴巴阿里星人才计划</span></li>
+  <li>Huawei Top Minds <span lang="zh">华为Topminds天才少年</span></li>
+  <li>ByteDance Frontier Talent Program (Singapore) <span lang="zh">字节跳动前沿人才计划（新加坡）</span></li>
+  <li>JD.com Top Young Technical Genius (TGT) Program <span lang="zh">京东TGT人才计划</span></li>
+  <li>Meituan Beidou Top Talent Program (Internship) <span lang="zh">美团北斗人才计划（实习）</span></li>
+  <li>ModelBest “Ahead Four” Top Talent Program (Internship) <span lang="zh">面壁前进四人才计划（实习）</span></li>
+  <li>Zhuoyu Navigator Talent Program <span lang="zh">卓驭领航者人才计划</span></li>
+  <li>OPPO OStar <span lang="zh">OPPO OStar 人才计划</span></li>
+  <li>Xiaohongshu RedStar <span lang="zh">小红书 RedStar</span></li>
+</ul>
 </div>
 
 <div id="panel-degrees" class="publication-panel" role="tabpanel" aria-labelledby="tab-degrees" tabindex="0" markdown="1">
@@ -1006,9 +1033,7 @@ I am currently seeking suitable collaboration or job opportunities. Feel free to
 
 {% include publication-tabs.html %}
 
-<span class='anchor' id='visitor-stats'></span>
-
-# 📊 Visitor Statistics
+<h1 id="visitor-stats">Visitor Statistics</h1>
 
 Tracking started in February 2026.
 

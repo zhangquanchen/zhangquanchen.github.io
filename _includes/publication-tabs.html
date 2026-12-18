@@ -1,168 +1,92 @@
-<style>
-.publication-tabs {
-  display: flex;
-  align-items: stretch;
-  gap: clamp(18px, 3.5vw, 36px);
-  margin: 18px 0 12px;
-  border-bottom: 1px solid #e4e7eb;
-}
-.publication-tabs [role="tab"] {
-  position: relative;
-  flex: 0 0 auto;
-  min-height: 48px;
-  margin: 0 0 -1px;
-  padding: 10px 0 14px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: #707780;
-  font: inherit;
-  font-size: 0.95em;
-  font-weight: 600;
-  line-height: 1.4;
-  text-align: left;
-  cursor: pointer;
-  transition: color 160ms ease;
-}
-.publication-tabs [role="tab"]::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 3px;
-  border-radius: 2px 2px 0 0;
-  background: #1675b6;
-  transform: scaleX(0);
-  transition: transform 160ms ease;
-}
-.publication-tabs [role="tab"]:hover {
-  color: #1675b6;
-}
-.publication-tabs [aria-selected="true"] {
-  color: #182b3a;
-}
-.publication-tabs [aria-selected="true"]::after {
-  transform: scaleX(1);
-}
-.publication-tabs [role="tab"]:focus-visible,
-.publication-panel:focus-visible {
-  outline: 2px solid #1675b6;
-  outline-offset: 4px;
-}
-.publication-panel {
-  scroll-margin-top: 80px;
-}
-.publication-panel > ul {
-  margin: 18px 0 28px;
-  padding-left: 1.25em;
-}
-.publication-panel > ul > li {
-  margin-bottom: 0.45em;
-  padding-left: 0.15em;
-  line-height: 1.7;
-}
-.publication-panel > ul > li::marker {
-  color: #8b949e;
-}
-.publication-panel > ul > li:last-child {
-  margin-bottom: 0;
-}
-.publication-panel[hidden] {
-  display: none !important;
-}
-@media (max-width: 600px) {
-  .publication-tabs {
-    gap: 16px;
-  }
-  .publication-tabs [role="tab"] {
-    flex: 1 1 0;
-    min-width: 0;
-    padding: 10px 0 12px;
-    font-size: 0.8em;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .publication-tabs [role="tab"],
-  .publication-tabs [role="tab"]::after {
-    transition: none;
-  }
-}
-</style>
 <script>
 (function () {
-  document.querySelectorAll('.publication-tabs').forEach(function (tablist) {
-  var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
-  var panels = tabs.map(function (tab) {
-    return document.getElementById(tab.getAttribute('aria-controls'));
+  const nav = document.getElementById('site-nav');
+  const menuButton = nav.querySelector('button');
+  const menu = nav.querySelector('.hidden-links');
+  menuButton.addEventListener('click', () => {
+    menuButton.setAttribute('aria-expanded', String(menu.classList.contains('hidden')));
   });
 
-  function selectTab(index, focus) {
-    tabs.forEach(function (tab, i) {
-      tab.setAttribute('aria-selected', String(i === index));
-      tab.tabIndex = i === index ? 0 : -1;
-      panels[i].hidden = i !== index;
-    });
-    if (focus) tabs[index].focus();
+  const sections = Array.from(nav.querySelectorAll('a')).map(link => ({
+    link, heading: document.getElementById(link.hash.slice(1))
+  }));
+  let activeSection;
+  function markSection() {
+    const current = sections.filter(item => item.heading.getBoundingClientRect().top <= 100).pop() || sections[0];
+    if (current === activeSection) return;
+    if (activeSection) activeSection.link.removeAttribute('aria-current');
+    current.link.setAttribute('aria-current', 'location');
+    activeSection = current;
   }
+  window.addEventListener('scroll', markSection, { passive: true });
+  markSection();
 
-  tabs.forEach(function (tab, index) {
-    tab.addEventListener('click', function () { selectTab(index, false); });
-    tab.addEventListener('keydown', function (event) {
-      var next;
-      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-      else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
-      else if (event.key === 'Home') next = 0;
-      else if (event.key === 'End') next = tabs.length - 1;
-      else return;
-      event.preventDefault();
-      selectTab(next, true);
+  const panels = new Map();
+  document.querySelectorAll('.publication-tabs').forEach(tablist => {
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    const group = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+    function select(index) {
+      tabs.forEach((tab, i) => {
+        tab.setAttribute('aria-selected', String(i === index));
+        tab.tabIndex = i === index ? 0 : -1;
+        group[i].hidden = i !== index;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      panels.set(group[index], { tablist, select: () => select(index) });
+      tab.addEventListener('click', () => select(index));
+      tab.addEventListener('keydown', event => {
+        let next;
+        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        select(next);
+        tabs[next].focus();
+      });
     });
+    select(0);
   });
 
-  // Reveal the correct panel for direct links to papers or other section content.
-  function revealLinkedPaper() {
-    var id;
-    try { id = decodeURIComponent(window.location.hash.slice(1)); }
-    catch (error) { return; }
-    var target = document.getElementById(id);
-    if (!target) return;
-    var panel = target.closest('.publication-panel');
-    var index = panels.indexOf(panel);
-    if (index === -1) return;
-    selectTab(index, false);
-    target.scrollIntoView({ block: 'start' });
+  // Show hidden papers before scrolling. Keep the tabs in view for area links.
+  function reveal(hash) {
+    let target;
+    try { target = document.getElementById(decodeURIComponent(hash.slice(1))); }
+    catch { return false; }
+    if (!target) return false;
+    const panel = target.closest('.publication-panel');
+    const entry = panels.get(panel);
+    if (entry) entry.select();
+    const destination = panel === target ? entry.tablist : target;
+    destination.scrollIntoView({ block: 'start' });
+    return true;
   }
 
-  selectTab(0, false);
-  revealLinkedPaper();
-  window.addEventListener('hashchange', revealLinkedPaper);
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  if (location.hash) {
+    reveal(location.hash);
+    // Images and restored scroll positions may move a deep link on reload.
+    const initialHash = location.hash;
+    window.addEventListener('load', () => requestAnimationFrame(() => {
+      if (location.hash === initialHash) reveal(initialHash);
+    }), { once: true });
+  }
 
-  // The site's smooth-scroll plugin intercepts anchor clicks without changing
-  // the hash. Reveal hidden panels before it can measure or scroll to them.
-  document.addEventListener('click', function (event) {
+  // Handle same-page links before the theme's smooth-scroll plugin.
+  document.addEventListener('click', event => {
     if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    var link = event.target.closest('a[href]');
-    if (!link) return;
-    var href = link.getAttribute('href');
-    var url = new URL(href, window.location.href);
-    if (url.origin !== window.location.origin || url.pathname !== window.location.pathname || url.search !== window.location.search || !url.hash) return;
-    var id;
-    try { id = decodeURIComponent(url.hash.slice(1)); }
-    catch (error) { return; }
-    var target = document.getElementById(id);
-    if (!target) return;
-    var index = panels.indexOf(target.closest('.publication-panel'));
-    if (index === -1) return;
+    const link = event.target.closest('a[href]');
+    if (!link || link.origin !== location.origin || link.pathname !== location.pathname ||
+        link.search !== location.search || !link.hash || !reveal(link.hash)) return;
     event.preventDefault();
     event.stopImmediatePropagation();
-    selectTab(index, false);
-    if (window.location.hash !== url.hash) {
-      window.history.pushState(null, '', window.location.origin + window.location.pathname + window.location.search + url.hash);
-    }
-    target.scrollIntoView({ block: 'start' });
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    if (!menu.classList.contains('hidden')) menuButton.click();
+    const target = document.getElementById(link.hash.slice(1));
+    if (panels.has(target)) document.getElementById(target.getAttribute('aria-labelledby')).focus({ preventScroll: true });
   }, true);
-  });
 }());
 </script>
