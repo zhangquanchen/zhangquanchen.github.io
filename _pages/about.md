@@ -921,9 +921,9 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 - **Dec 2025 – Apr 2026:** [Tencent](https://www.tencent.com/en-us/) · Research Intern (**青云人才计划**) · **Hunyuan** Multimodal LLM Group
 - **Aug 2025 – Dec 2025:** [Meituan](https://www.meituan.com/) · Research Intern (**北斗人才计划**) · M17 **LongCat** Foundation Model Group
 - **Apr 2025 – Aug 2025:** [ByteDance](https://www.bytedance.com/zh/) · Research Intern (**筋斗云人才计划**) · Multimodal LLM Content Understanding Group
-- **Dec 2024 – Mar 2025:** [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia-zh-cn/) · Research Intern (**Rising Star Award**) · AI/ML Group
+- **Dec 2024 – Mar 2025:** [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia-zh-cn/) · Research Intern (Rising Star Award) · AI/ML Group
 - **May 2024 – Aug 2024:** [Tencent](https://www.tencent.com/en-us/) · Research Intern · QQ Multimodal LLM Group
-- **2022 – 2024:** [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368) · **Chief Technology Officer (CTO)** and **Co-founder**
+- **2022 – 2024:** [Beijing OneXOne Tech Co., Ltd.](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%B8%80%E5%B9%B3%E6%96%B9%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/65017368) · Chief Technology Officer (**CTO**) and **Co-founder**
 {: .experience-list}
 
 <h1 id="education">Education</h1>
