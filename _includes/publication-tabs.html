@@ -21,6 +21,37 @@
   window.addEventListener('scroll', markSection, { passive: true });
   markSection();
 
+  // Keep small lists in full and let visitors expand longer ones in place.
+  function foldList(container, selector, limit = 6) {
+    const entries = container.querySelectorAll(selector);
+    if (entries.length <= limit + 1) return;
+    const details = document.createElement('details');
+    details.className = 'more-items';
+    const summary = document.createElement('summary');
+    summary.innerHTML = `<span class="show-more">More… (${entries.length - limit})</span><span class="show-less">Less</span>`;
+    details.appendChild(summary);
+
+    if (container.tagName === 'UL') {
+      const rest = document.createElement('ul');
+      rest.className = container.className;
+      rest.append(...Array.from(entries).slice(limit));
+      details.appendChild(rest);
+      container.after(details);
+    } else {
+      // Move anchors with their papers so deep links can open the disclosure.
+      const previous = entries[limit].previousElementSibling;
+      const start = previous.matches('.anchor') ? previous : entries[limit];
+      const range = document.createRange();
+      range.selectNodeContents(container);
+      range.setStartBefore(start);
+      details.appendChild(range.extractContents());
+      container.appendChild(details);
+    }
+  }
+
+  foldList(document.querySelector('#panel-talent > ul'), 'li');
+  document.querySelectorAll('[id^="publications-"].publication-panel').forEach(panel => foldList(panel, '.paper-box'));
+
   const panels = new Map();
   document.querySelectorAll('.publication-tabs').forEach(tablist => {
     const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
@@ -60,6 +91,8 @@
     const panel = target.closest('.publication-panel');
     const entry = panels.get(panel);
     if (entry) entry.select();
+    const details = target.closest('.more-items');
+    if (details) details.open = true;
     const destination = panel === target ? entry.tablist : target;
     destination.scrollIntoView({ block: 'start' });
     return true;
