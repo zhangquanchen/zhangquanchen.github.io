@@ -29,6 +29,7 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <h1 id="news">News</h1>
 
+- *2026.12:* 🎉 Release technical report <a href="/#report-llava-ov25"><em>LLaVA-OneVision-2.5</em></a>.
 - *2026.12:* 🎉 Release technical report <a href="/#report-zgcm-1-5"><em>ZGCM-1.5</em></a>.
 - *2026.12:* 🎉 1 paper (<a href="/#paper-4dthinker">4DThinker</a>) has been accepted by **ICLR 2027**.
 - *2026.10:* 🎉 Release technical report <a href="/#report-youtu-parsing-omni"><em>Youtu-Parsing-Omni</em></a>.
@@ -53,6 +54,30 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 <h1 id="technical-report">Technical Report</h1>
 
 <h2 class="report-category" id="foundation-models">Foundation Models</h2>
+
+<span class='anchor' id='report-llava-ov25'></span>
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class='paper-image-wrap'>
+      <div class="badge">Report</div>
+      <a href="images/ov25.png" aria-label="Enlarge the LLaVA-OneVision-2.5 diagram">
+        <img src="images/ov25.png" width="841" height="551" alt="LLaVA-OneVision-2.5 Adaptive Peak-Canvas overview">
+      </a>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'>LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence</div>
+    <div class='paper-authors'>LMMs-Lab · <strong>Zhangquan Chen</strong></div>
+    <div class='paper-venue'>Technical report, 2026</div>
+    <div class='paper-links'>
+      <a href="https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/"><i class="fas fa-home"></i> Project page</a>
+      <a href="https://arxiv.org/pdf/2612.38897"><i class="fas fa-file-pdf"></i> Paper</a>
+      <a href="https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5"><i class="fab fa-github"></i> Code</a>
+      <a href="https://huggingface.co/collections/lmms-lab-encoder/llava-onevision-25"><i class="fas fa-cube"></i> Model</a>
+      <a href="https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-2.5-Streaming-Data"><i class="fas fa-database"></i> Dataset</a>
+    </div>
+  </div>
+</div>
 
 <span class='anchor' id='report-zgcm-1-5'></span>
 <div class='paper-box'>
