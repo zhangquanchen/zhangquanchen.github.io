@@ -1042,9 +1042,9 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 <ul class="talent-list">
   <li>Tencent Qingyun Top Talent Program <span lang="zh">腾讯青云人才计划</span></li>
   <li>ByteDance Seed Large Model Talent Program (Internship) <span lang="zh">Seed大模型人才计划（实习）</span></li>
-  <li>ByteDance Jindouyun Top Talent Program (Internship) <span lang="zh">字节筋斗云人才计划（实习）</span></li>
   <li>Alibaba Star Talent Program <span lang="zh">阿里巴巴阿里星人才计划</span></li>
   <li>Huawei Top Minds <span lang="zh">华为Topminds天才少年</span></li>
+  <li>ByteDance Jindouyun Top Talent Program (Internship) <span lang="zh">字节筋斗云人才计划（实习）</span></li>
   <li>JD.com Top Young Technical Genius (TGT) Program <span lang="zh">京东TGT人才计划</span></li>
   <li>ByteDance Frontier Talent Program (Singapore) <span lang="zh">字节跳动前沿人才计划（新加坡）</span></li>
   <li>Meituan Beidou Top Talent Program (Internship) <span lang="zh">美团北斗人才计划（实习）</span></li>

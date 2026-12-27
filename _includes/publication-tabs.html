@@ -50,7 +50,7 @@
     }
   }
 
-  foldList(document.querySelector('#panel-talent > ul'), 'li');
+  foldList(document.querySelector('#panel-talent > ul'), 'li', 4);
   document.querySelectorAll('[id^="publications-"].publication-panel').forEach(panel => foldList(panel, '.paper-box'));
 
   const panels = new Map();
