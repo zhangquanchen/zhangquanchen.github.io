@@ -1066,7 +1066,7 @@ I am open to collaborations and job opportunities. Feel free to reach out at [cz
 
 <span class='anchor' id='services'></span>
 
-- **Reviewer:** ICML, NeurIPS, ICLR, AAAI, ECCV and other top-tier conferences/journals in computer vision and machine learning.
+- **Reviewer:** ICML, NeurIPS, ICLR, AAAI, CVPR, ECCV and other top-tier conferences/journals in computer vision and machine learning.
 - **Teaching Assistant:** Computational Photography, Tsinghua University (Spring 2026); Digital Image and Video Processing, Tsinghua University (Fall 2026).
 
 </div>
